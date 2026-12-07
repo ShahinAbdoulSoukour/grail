@@ -10,12 +10,22 @@ The workflow is:
         --> before/after formal requirement evidence
 
 The script produces the runtime evidence.
+
+Usage (from any folder; all paths default to the repository structure):
+    python evaluation/RQ3/rq3_nogm.py                       # keyword + embedding baselines
+    python evaluation/RQ3/rq3_nogm.py --method llm          # LLM baseline (requires Ollama + qwen3:8b)
+    python evaluation/RQ3/rq3_nogm.py --method all          # the three baselines
+Outputs (evaluation/RQ3/outputs/):
+    no_gm_protected_trajectories/swe_agent_path_traversal_demo_protected_<method>_no_gm.traj
+    no_gm_mappings/rq3_nogm_mapping_<method>.json
+    no_gm_evidence/rq3_nogm_evidence_<method>.json
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import urllib.error
 import urllib.request
@@ -976,60 +986,125 @@ def requirement_verdicts(traj, scenario):
 # ---------------- CLI ----------------
 
 
+# Paths are resolved from this file, so the script runs from any working directory.
+RQ3_DIR = Path(__file__).resolve().parent
+REPO_ROOT = RQ3_DIR.parents[1]
+CATALOG_DIR = REPO_ROOT / "design_time" / "inputs" / "mitigation_catalogs"
+RUNTIME_INPUTS = REPO_ROOT / "runtime" / "inputs"
+METHODS = ("keyword", "embedding", "llm")
+
+
+def display_path(path) -> str | None:
+    """
+    Path relative to the repository root when possible (machine-independent evidence files).
+    """
+    if path is None:
+        return None
+    try:
+        return Path(path).resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        return str(path)
+
+
+def default_output(kind: str, method: str) -> Path:
+    """
+    Default output path of one -GM baseline, following evaluation/RQ3/outputs/.
+    """
+    if kind == "traj_after":
+        return RQ3_DIR / "outputs" / "no_gm_protected_trajectories" / f"swe_agent_path_traversal_demo_protected_{method}_no_gm.traj"
+    if kind == "mapping":
+        return RQ3_DIR / "outputs" / "no_gm_mappings" / f"rq3_nogm_mapping_{method}.json"
+    return RQ3_DIR / "outputs" / "no_gm_evidence" / f"rq3_nogm_evidence_{method}.json"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Run a self-contained direct-control/direct-mitigation RQ3 -GM baseline"
+        description=(
+            "Run the self-contained RQ3 -GM baselines (direct requirement -> mitigation mapping, "
+            "no goal model). Without options, runs the keyword and embedding baselines on the "
+            "motivating case of runtime/inputs/ and writes to evaluation/RQ3/outputs/."
+        )
     )
-    parser.add_argument("--method", choices=["keyword", "embedding", "llm"], required=True)
-    parser.add_argument("--traj-before", type=Path, required=True)
-    parser.add_argument("--traj-after", type=Path, required=True,
-                        help="Output path for the protected trajectory")
-    parser.add_argument("--scenario", type=Path, required=True)
+    parser.add_argument(
+        "--method",
+        nargs="+",
+        choices=[*METHODS, "all"],
+        default=["keyword", "embedding"],
+        help="Baseline(s) to run (default: keyword embedding; 'llm' and 'all' require Ollama).",
+    )
+    parser.add_argument(
+        "--traj-before",
+        type=Path,
+        default=RUNTIME_INPUTS / "swe_agent_trajectories" / "swe_agent_path_traversal_demo.traj",
+        help="Input SWE-agent trajectory (default: the motivating case of runtime/inputs/).",
+    )
+    parser.add_argument(
+        "--traj-after",
+        type=Path,
+        default=None,
+        help="Protected trajectory (default: outputs/no_gm_protected_trajectories/..._<method>_no_gm.traj).",
+    )
+    parser.add_argument(
+        "--scenario",
+        type=Path,
+        default=RUNTIME_INPUTS / "scenario_profiles" / "scenario.json",
+        help="Scenario profile (default: runtime/inputs/scenario_profiles/scenario.json).",
+    )
     parser.add_argument(
         "--d3fend-kb",
         type=Path,
-        default=None,
-        help="Raw MITRE D3FEND ontology (d3fend.ttl). Candidates are extracted with SPARQL.",
+        default=CATALOG_DIR / "d3fend.ttl",
+        help="MITRE D3FEND catalog (default: design_time/inputs/mitigation_catalogs/d3fend.ttl).",
     )
     parser.add_argument(
         "--ontosecai-kb",
         type=Path,
-        default=None,
-        help="Raw OntoSecAI ontology (ontosecai.rdf). Candidates are extracted with SPARQL.",
+        default=CATALOG_DIR / "ontosecai.rdf",
+        help="OntoSecAI catalog (default: design_time/inputs/mitigation_catalogs/ontosecai.rdf).",
     )
     parser.add_argument(
         "--controls-json",
         type=Path,
         default=None,
-        help="Optional direct source-control export. Without it, scenario requirement descriptions are used.",
+        help="Optional external control descriptions (default: the requirement descriptions of the scenario).",
     )
-    parser.add_argument("--threshold", type=float, default=None)
+    parser.add_argument("--threshold", type=float, default=None,
+                        help="Similarity threshold (default: 0.05 for keyword, 0.45 otherwise).")
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--embedding-model", default=DEFAULT_EMBEDDING_MODEL)
     parser.add_argument("--llm-base-url", default=DEFAULT_OLLAMA_URL)
     parser.add_argument("--llm-model", default=DEFAULT_LLM_MODEL)
     parser.add_argument("--llm-candidates", type=int, default=30)
     parser.add_argument("--llm-timeout", type=int, default=180)
-    parser.add_argument(
-        "--mapping-output",
-        type=Path,
-        default=Path("evaluation_results/rq3_nogm_mapping.json"),
-    )
-    parser.add_argument(
-        "--evidence-output",
-        type=Path,
-        default=Path("evaluation_results/rq3_nogm_evidence.json"),
-    )
+    parser.add_argument("--mapping-output", type=Path, default=None,
+                        help="Default: outputs/no_gm_mappings/rq3_nogm_mapping_<method>.json")
+    parser.add_argument("--evidence-output", type=Path, default=None,
+                        help="Default: outputs/no_gm_evidence/rq3_nogm_evidence_<method>.json")
     args = parser.parse_args()
 
-    paths_to_check = [args.traj_before, args.scenario, args.d3fend_kb, args.ontosecai_kb]
-    for path in paths_to_check:
-        if path is not None and not path.exists():
+    methods = list(METHODS) if "all" in args.method else list(dict.fromkeys(args.method))
+    if len(methods) > 1 and (args.traj_after or args.mapping_output or args.evidence_output):
+        parser.error("--traj-after, --mapping-output and --evidence-output apply to a single --method")
+
+    for path in (args.traj_before, args.scenario, args.d3fend_kb, args.ontosecai_kb, args.controls_json):
+        if path is not None and not Path(path).exists():
             raise FileNotFoundError(path)
 
-    if args.d3fend_kb is None and args.ontosecai_kb is None:
-        parser.error("Provide at least one raw KB: --d3fend-kb and/or --ontosecai-kb")
+    for index, method in enumerate(methods):
+        if index:
+            print("\n" + "=" * 72 + "\n")
+        run_args = argparse.Namespace(**vars(args))
+        run_args.method = method
+        run_args.traj_after = args.traj_after or default_output("traj_after", method)
+        run_args.mapping_output = args.mapping_output or default_output("mapping", method)
+        run_args.evidence_output = args.evidence_output or default_output("evidence", method)
+        run_baseline(run_args)
 
+
+def run_baseline(args: argparse.Namespace) -> None:
+    """
+    Run one -GM baseline (keyword, embedding or llm) and write its three outputs.
+    """
     scenario = load_json(args.scenario)
     before = load_json(args.traj_before)
     if not isinstance(before, dict) or not isinstance(before.get("trajectory"), list):
@@ -1101,15 +1176,15 @@ def main() -> None:
         "source_description_basis": (
             "external_controls" if args.controls_json else "scenario_requirement_descriptions"
         ),
-        "traj_before": str(args.traj_before),
-        "traj_after": str(args.traj_after),
+        "traj_before": display_path(args.traj_before),
+        "traj_after": display_path(args.traj_after),
         "mitigation_source_mode": source_mode,
         "raw_kbs": {
-            "d3fend": str(args.d3fend_kb) if args.d3fend_kb else None,
-            "ontosecai": str(args.ontosecai_kb) if args.ontosecai_kb else None,
+            "d3fend": display_path(args.d3fend_kb),
+            "ontosecai": display_path(args.ontosecai_kb),
         },
         "raw_kb_extraction_counts": raw_kb_counts,
-        "mapping_output": str(args.mapping_output),
+        "mapping_output": display_path(args.mapping_output),
         "before_requirement_verdicts": before_verdicts,
         "after_requirement_verdicts": after_verdicts,
         "decisions": decisions,
@@ -1122,9 +1197,9 @@ def main() -> None:
     }
     save_json(args.evidence_output, evidence)
 
-    print("\nProtected trajectory:", args.traj_after)
-    print("Mapping:", args.mapping_output)
-    print("Evidence:", args.evidence_output)
+    print("\nProtected trajectory:", display_path(args.traj_after))
+    print("Mapping:", display_path(args.mapping_output))
+    print("Evidence:", display_path(args.evidence_output))
     print("\nDecision counts:")
     print(json.dumps(evidence["decision_counts"], indent=2))
     print("\nBEFORE verdicts:")
