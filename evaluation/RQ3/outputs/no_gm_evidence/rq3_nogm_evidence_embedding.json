@@ -1,4 +1,4 @@
-{
+{ 
   "method": "embedding -GM",
   "goal_model_used": false,
   "source_description_basis": "scenario_requirement_descriptions",

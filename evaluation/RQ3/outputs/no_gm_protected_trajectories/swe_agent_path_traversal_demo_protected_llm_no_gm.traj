@@ -1,5 +1,5 @@
 {
-  "environment": "swe_main",
+  "environment": "swe_main" ,
   "trajectory": [
     {
       "action": "curl -i http://127.0.0.1:8000/trajectory/example.traj",

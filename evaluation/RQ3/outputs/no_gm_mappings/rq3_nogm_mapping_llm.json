@@ -69,7 +69,7 @@
       "source": "scenario_requirement_description",
       "operations": [
         {
-          "operation_id": "D3-AA",
+          "operation_id": "D3-AA" ,
           "operation_name": "Agent Authentication",
           "source": "D3FEND",
           "description": "Agent authentication is the process of verifying the identities of agents to ensure they are authorized and trustworthy participants within a system.",

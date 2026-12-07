@@ -169,7 +169,7 @@
           "status": "SATISFIED",
           "violation_trigger_states": []
         },
-        {
+        { 
           "id": "REQ-PATH-001",
           "status": "SATISFIED",
           "violation_trigger_states": []
