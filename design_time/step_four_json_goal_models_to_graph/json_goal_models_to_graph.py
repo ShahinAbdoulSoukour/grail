@@ -23,7 +23,12 @@ from rdflib.namespace import RDFS, XSD
 
 # ---- Configuration ----
 DEFAULT_INPUT_PATTERN = "*_leaf_goals_classified.operationalized_embeddings.json"
-DEFAULT_OUTPUT = "../outputs/goal_models_KG/merged_goal_models.ttl" # default Turtle output name
+DEFAULT_OUTPUT = "merged_goal_models.ttl" # default Turtle output name
+
+# Paths are resolved from this file, so the script runs from any working directory.
+DESIGN_TIME_DIR = Path(__file__).resolve().parents[1]
+DEFAULT_BASE_DIR = DESIGN_TIME_DIR / "outputs" / "goal_models_JSON"  # input goal models
+DEFAULT_KG_DIR = DESIGN_TIME_DIR / "outputs" / "goal_models_KG"      # output knowledge graphs
 
 BASE = Namespace("https://example.org/goal-model/")
 GOAL = Namespace("https://example.org/goal-model/ontology/")
@@ -548,13 +553,14 @@ def parse_args():
     )
     parser.add_argument(
         "--base-dir",
-        default=".",
-        help="Project directory containing the goal-model directories.",
+        default=str(DEFAULT_BASE_DIR),
+        help="Directory searched recursively for the goal-model JSON files "
+             "(default: design_time/outputs/goal_models_JSON).",
     )
     parser.add_argument(
         "--output",
         default=DEFAULT_OUTPUT,
-        help=f"Output Turtle file (default: {DEFAULT_OUTPUT}).",
+        help=f"Output Turtle file; a bare file name is written to design_time/outputs/goal_models_KG/ (default: {DEFAULT_OUTPUT}).",
     )
     parser.add_argument(
         "--input-pattern",
@@ -572,7 +578,12 @@ def main():
     """
     args = parse_args()
     base_dir = Path(args.base_dir).resolve()
-    output_path = base_dir / args.output
+    output_path = Path(args.output)
+    if not output_path.is_absolute() and output_path.parent == Path("."):
+        # A bare file name goes to the knowledge-graph output folder.
+        output_path = DEFAULT_KG_DIR / output_path
+    output_path = output_path.resolve()
+    output_path.parent.mkdir(parents=True, exist_ok=True)
     input_pattern = args.input_pattern
 
     graph = Graph()
