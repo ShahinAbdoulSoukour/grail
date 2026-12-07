@@ -22,10 +22,12 @@ Outputs (in --out-dir):
   rq2_decisions.json   every decision with its full trace (audit trail)
   rq2_metrics.json     the four metrics per configuration
 
-Usage (ablation: prototype vs extended adapters, top-5 vs top-10 goals):
-  python compute_rq2_metrics.py --adapters prototype --top-k-goals 5  --out-dir rq2_results_prototype
-  python compute_rq2_metrics.py --adapters extended  --top-k-goals 5  --out-dir rq2_results_extended_k5
-  python compute_rq2_metrics.py --adapters extended  --top-k-goals 10 --out-dir rq2_results_extended_k10
+Usage, from evaluation/RQ2/ (ablation: prototype vs extended adapters, top-5 vs top-10 goals).
+By default, the KGs, the GRAIL runtime, the trajectories and the scenario are found from this file's location,
+and --out-dir is derived from --adapters and --top-k-goals (the three folders below), so --out-dir can be omitted:
+  python compute_rq2_metrics.py --adapters prototype --top-k-goals 5  --out-dir outputs/rq2_results_prototype
+  python compute_rq2_metrics.py --adapters extended  --top-k-goals 5  --out-dir outputs/rq2_results_extended_k5
+  python compute_rq2_metrics.py --adapters extended  --top-k-goals 10 --out-dir outputs/rq2_results_extended_k10
 """
 
 from __future__ import annotations
@@ -39,6 +41,10 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+# Paths are resolved from this file, so the script runs from any working directory.
+RQ_DIR = Path(__file__).resolve().parent
+REPO_ROOT = RQ_DIR.parents[1]
+
 KGS = [("kws", "Keyword +GM"), ("embedding", "Embedding +GM"), ("llm", "LLM +GM")]
 
 
@@ -47,6 +53,16 @@ def load_grail(path):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+def display_path(path):
+    """
+    Path relative to the repository root when possible.
+    """
+    try:
+        return Path(path).resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        return str(path)
 
 
 def pct(a, b):
@@ -94,11 +110,12 @@ def actionable(G, store, goal_uri, event_type, args, cache):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--kg-dir", default="../../")
-    ap.add_argument("--traj-dir", default="rq2_trajectories")
-    ap.add_argument("--scenario", default="scenario_rq2.json")
-    ap.add_argument("--grail-script", default="../../security_reasoning_grail_pymodelchecking.py")
-    ap.add_argument("--out-dir", default="rq2_results_extended_k5")
+    ap.add_argument("--kg-dir", default=str(REPO_ROOT / "design_time" / "outputs" / "goal_models_KG"))
+    ap.add_argument("--traj-dir", default=str(RQ_DIR / "inputs" / "rq2_trajectories"))
+    ap.add_argument("--scenario", default=str(RQ_DIR / "inputs" / "scenario_rq2.json"))
+    ap.add_argument("--grail-script", default=str(REPO_ROOT / "runtime" / "security_reasoning_grail_pymodelchecking.py"))
+    ap.add_argument("--out-dir", default=None,
+                    help="Default: outputs/rq2_results_prototype (prototype, k=5) or outputs/rq2_results_<adapters>_k<k>")
     ap.add_argument("--top-k-goals", type=int, default=5)
     ap.add_argument("--operation-limit", type=int, default=10)
     ap.add_argument("--operation-score-threshold", type=float, default=0.45)
@@ -106,6 +123,12 @@ def main():
     ap.add_argument("--adapters", choices=["prototype", "extended"], default="extended",
                     help="Enforcement-adapter vocabulary of the GRAIL runtime (ablation).")
     args = ap.parse_args()
+
+    if args.out_dir is None:
+        # Same folder names as the shipped results (prototype k=5, extended k=5, extended k=10).
+        name = ("rq2_results_prototype" if args.adapters == "prototype" and args.top_k_goals == 5
+                else f"rq2_results_{args.adapters}_k{args.top_k_goals}")
+        args.out_dir = str(RQ_DIR / "outputs" / name)
 
     os.environ["GRAIL_ADAPTERS"] = args.adapters   # read by the GRAIL module at import time
     G = load_grail(args.grail_script)
@@ -119,7 +142,7 @@ def main():
 
     all_decisions = []
     metrics = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-               "trajectories": [p.name for p in traj_paths], "scenario": str(args.scenario),
+               "trajectories": [p.name for p in traj_paths], "scenario": Path(args.scenario).name,
                "adapters": G.ADAPTER_VOCABULARY, "top_k_goals": args.top_k_goals,
                "configurations": {}}
 
@@ -216,7 +239,7 @@ def main():
 
     C = metrics["configurations"]
 
-    print(f"{len(all_decisions)} decisions (adapters={G.ADAPTER_VOCABULARY}, top-k={args.top_k_goals}) -> {out}/")
+    print(f"{len(all_decisions)} decisions (adapters={G.ADAPTER_VOCABULARY}, top-k={args.top_k_goals}) -> {display_path(out)}/")
     for k, v in C.items():
         print(f"  {v['label']:15s} traced={v['traced_to_standard_pct']}%  hops={v['trace_length_hops']['mean']}  "
               f"actionable={v['actionable_goal_pct']}%  scored={v['scored_justification_pct']}%  "

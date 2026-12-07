@@ -10,14 +10,17 @@ Inputs: the rq2_metrics.json files written by compute_rq2_metrics.py, e.g.
 Output: fig_rq2_enforcement.pdf  (+ rq2_figure_data.json with the plotted values)
 
 Usage:
-    python make_rq2_figure.py --runs rq2_results_prototype rq2_results_extended_k5 \
-           rq2_results_extended_k10 --out-dir figures/
+    python make_rq2_figure.py        # default: the three runs of outputs/, figure written to outputs/figures/
 Requirements: pip install matplotlib numpy
 """
 
 import argparse
 import json
 from pathlib import Path
+
+# Paths are resolved from this file, so the script runs from any working directory.
+RQ_DIR = Path(__file__).resolve().parent
+REPO_ROOT = RQ_DIR.parents[1]
 
 import matplotlib
 matplotlib.use("Agg")
@@ -37,8 +40,11 @@ def run_label(m):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--runs", nargs="+", required=True, help="Result directories (one per run)")
-    ap.add_argument("--out-dir", default=".")
+    ap.add_argument("--runs", nargs="+",
+                    default=[str(RQ_DIR / "outputs" / d) for d in
+                             ("rq2_results_prototype", "rq2_results_extended_k5", "rq2_results_extended_k10")],
+                    help="Result directories (one per run); default: the three runs of the paper")
+    ap.add_argument("--out-dir", default=str(RQ_DIR / "outputs" / "figures"))
     args = ap.parse_args()
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
