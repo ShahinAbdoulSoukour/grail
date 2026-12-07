@@ -69,19 +69,19 @@ PRESENCE_PENALTY = 1.5 # Strongly penalises repeated tokens. Prevents the model 
 
 # Input directory containing the goal-model JSON files.
 GOAL_MODEL_DIRS = {
-    "ISO 27001": "goal_models_ISO27001",
-    "ISO 42001": "goal_models_ISO42001",
-    "NIST": "goal_models_NIST",
-    "CIS": "goal_models_CIS",
-    "AI-RMF": "goal_models_AIRMF",
+    "ISO 27001": "../goal_models_ISO27001",
+    "ISO 42001": "../goal_models_ISO42001",
+    "NIST": "../goal_models_NIST",
+    "CIS": "../goal_models_CIS",
+    "AI-RMF": "../goal_models_AIRMF",
 }
 
 INPUT_PATTERN = "*_leaf_goals_classified.json"
 
 OUTPUT_SUFFIX = ".operationalized_qwen.json"
 
-D3FEND_CANDIDATE_FILES = "d3fend.ttl"
-ONTOSECAI_CANDIDATE_FILES = "ontosecai.rdf"
+D3FEND_CANDIDATE_FILES = "../d3fend_ontosecai_kb/d3fend.ttl"
+ONTOSECAI_CANDIDATE_FILES = "../d3fend_ontosecai_kb/ontosecai.rdf"
 
 D3F = Namespace("http://d3fend.mitre.org/ontologies/d3fend.owl#")
 HES = Namespace("http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#")
@@ -92,7 +92,7 @@ def local_name(uri):
     """
     Extracts the fragment or last path segment of a URI.
     """
-    text = str(uri) # Normalise to string --> inputs may be URIRef objects.
+    text = str(uri) # Normalize to string --> inputs may be URIRef objects.
     # If the URI has a fragment separator, the local name is what follows #.
     if "#" in text:
         # Split on the last # and take everything after it. rsplit(..., 1) ensures a URI containing multiple # still behaves predictably.

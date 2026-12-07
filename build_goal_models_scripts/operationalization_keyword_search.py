@@ -14,15 +14,15 @@ from rdflib import Graph
 
 
 # ---- config ----
-D3FEND_FILE = "d3fend.ttl"
-ONTOSECAI_FILE = "ontosecai.rdf"
+D3FEND_FILE = "../d3fend_ontosecai_kb/d3fend.ttl"
+ONTOSECAI_FILE = "../d3fend_ontosecai_kb/ontosecai.rdf"
 
 GOAL_MODEL_DIRS = {
-    "ISO 27001": "goal_models_ISO27001",
-    "ISO 42001": "goal_models_ISO42001",
-    "NIST":      "goal_models_NIST",
-    "CIS":       "goal_models_CIS",
-    "AI-RMF":    "goal_models_AIRMF",
+    "ISO 27001": "../goal_models_ISO27001",
+    "ISO 42001": "../goal_models_ISO42001",
+    "NIST":      "../goal_models_NIST",
+    "CIS":       "../goal_models_CIS",
+    "AI-RMF":    "../goal_models_AIRMF",
 }
 
 # How many distinct goal nouns must match an entry before we commit to it.

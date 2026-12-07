@@ -36,8 +36,8 @@ from clause_to_root_goal import clause_to_root_goal
 from objectives_to_goals import convert_objective_to_goal
 from gov_controls_to_goals import transform_shall_statement, assign_goal_ids
 
-OUTDIR = "goal_models_CIS"
-SOURCE = "data/format_standards/CIS.json"
+OUTDIR = "../goal_models_CIS"
+SOURCE = "../gov_frameworks/CIS.json"
 
 
 def leaf_node(leaf):
