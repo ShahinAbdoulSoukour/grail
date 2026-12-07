@@ -2,18 +2,18 @@
   "method": "embedding -GM",
   "goal_model_used": false,
   "source_description_basis": "scenario_requirement_descriptions",
-  "traj_before": "swe_agent_path_traversal_demo.traj",
-  "traj_after": "swe_agent_path_traversal_demo_protected_embedding_no_gm.traj",
+  "traj_before": "runtime/inputs/swe_agent_trajectories/swe_agent_path_traversal_demo.traj",
+  "traj_after": "evaluation/RQ3/outputs/no_gm_protected_trajectories/swe_agent_path_traversal_demo_protected_embedding_no_gm.traj",
   "mitigation_source_mode": "raw_sparql",
   "raw_kbs": {
-    "d3fend": "d3fend.ttl",
-    "ontosecai": "ontosecai.rdf"
+    "d3fend": "design_time/inputs/mitigation_catalogs/d3fend.ttl",
+    "ontosecai": "design_time/inputs/mitigation_catalogs/ontosecai.rdf"
   },
   "raw_kb_extraction_counts": {
     "D3FEND": 271,
     "OntoSecAI": 79
   },
-  "mapping_output": "evaluation_results/rq3_nogm_mapping.json",
+  "mapping_output": "evaluation/RQ3/outputs/no_gm_mappings/rq3_nogm_mapping_embedding.json",
   "before_requirement_verdicts": {
     "REQ-AUTH-001": "SATISFIED",
     "REQ-PATH-001": "VIOLATED",

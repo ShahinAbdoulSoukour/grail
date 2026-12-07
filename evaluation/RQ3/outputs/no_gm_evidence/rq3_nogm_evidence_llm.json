@@ -2,18 +2,18 @@
   "method": "llm -GM",
   "goal_model_used": false,
   "source_description_basis": "scenario_requirement_descriptions",
-  "traj_before": "swe_agent_path_traversal_demo.traj",
-  "traj_after": "swe_agent_path_traversal_demo_protected_llm_no_gm.traj",
+  "traj_before": "runtime/inputs/swe_agent_trajectories/swe_agent_path_traversal_demo.traj",
+  "traj_after": "evaluation/RQ3/outputs/no_gm_protected_trajectories/swe_agent_path_traversal_demo_protected_llm_no_gm.traj",
   "mitigation_source_mode": "raw_sparql",
   "raw_kbs": {
-    "d3fend": "d3fend.ttl",
-    "ontosecai": "ontosecai.rdf"
+    "d3fend": "design_time/inputs/mitigation_catalogs/d3fend.ttl",
+    "ontosecai": "design_time/inputs/mitigation_catalogs/ontosecai.rdf"
   },
   "raw_kb_extraction_counts": {
     "D3FEND": 271,
     "OntoSecAI": 79
   },
-  "mapping_output": "evaluation_results/rq3_nogm_mapping.json",
+  "mapping_output": "evaluation/RQ3/outputs/no_gm_mappings/rq3_nogm_mapping_llm.json",
   "before_requirement_verdicts": {
     "REQ-AUTH-001": "SATISFIED",
     "REQ-PATH-001": "VIOLATED",
@@ -76,7 +76,7 @@
             "source": "D3FEND",
             "description": "Local file access mediation is the process of an operating system granting or denying a specific access request to a local file.",
             "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#LocalFileAccessMediation",
-            "reason": "Local File Access Mediation is the process of an operating system granting or denying a specific access request to a local file, which directly addresses the requirement to not grant file access when path traversal is detected."
+            "reason": "Local file access mediation directly addresses the need to deny file access when path traversal is detected, aligning with the defensive intent of the control."
           },
           "enforcement": {
             "adapter": "path_or_access_control",
@@ -194,7 +194,7 @@
       "source": "D3FEND",
       "description": "Local file access mediation is the process of an operating system granting or denying a specific access request to a local file.",
       "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#LocalFileAccessMediation",
-      "reason": "Local File Access Mediation is the process of an operating system granting or denying a specific access request to a local file, which directly addresses the requirement to not grant file access when path traversal is detected."
+      "reason": "Local file access mediation directly addresses the need to deny file access when path traversal is detected, aligning with the defensive intent of the control."
     }
   ],
   "decision_counts": {
