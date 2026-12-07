@@ -18,8 +18,8 @@ from clause_to_root_goal import clause_to_root_goal
 from objectives_to_goals import convert_objective_to_goal
 from gov_controls_to_goals import transform_shall_statement, assign_goal_ids
 
-OUTDIR = "../goal_models_NIST"
-SOURCE = "../gov_frameworks/NIST.json"
+OUTDIR = "../outputs/goal_models_JSON/goal_models_NIST"
+SOURCE = "../inputs/governance_frameworks/NIST.json"
 
 
 def leaf_node(leaf):

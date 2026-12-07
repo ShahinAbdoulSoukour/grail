@@ -23,7 +23,7 @@ from rdflib.namespace import RDFS, XSD
 
 # ---- Configuration ----
 DEFAULT_INPUT_PATTERN = "*_leaf_goals_classified.operationalized_embeddings.json"
-DEFAULT_OUTPUT = "merged_goal_models.ttl" # default Turtle output name
+DEFAULT_OUTPUT = "../outputs/goal_models_KG/merged_goal_models.ttl" # default Turtle output name
 
 BASE = Namespace("https://example.org/goal-model/")
 GOAL = Namespace("https://example.org/goal-model/ontology/")

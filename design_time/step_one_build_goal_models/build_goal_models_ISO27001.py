@@ -14,7 +14,7 @@ from clause_to_root_goal import clause_to_root_goal
 from objectives_to_goals import convert_objective_to_goal
 from gov_controls_to_goals import transform_shall_statement, assign_goal_ids
 
-OUTDIR = "../goal_models_ISO27001"
+OUTDIR = "../outputs/goal_models_JSON/goal_models_ISO27001"
 
 def leaf_node(leaf):
     """
@@ -107,7 +107,7 @@ def save_model(model, outdir=OUTDIR):
 
 
 if __name__ == "__main__":
-    with open("../gov_frameworks/iso27001.json", encoding="utf-8") as f:
+    with open("../inputs/governance_frameworks/iso27001.json", encoding="utf-8") as f:
         iso = json.load(f)
 
     for clause_id, clause in iso.items():

@@ -20,8 +20,8 @@ from clause_to_root_goal import clause_to_root_goal
 from objectives_to_goals import convert_objective_to_goal
 from gov_controls_to_goals import transform_shall_statement, assign_goal_ids
 
-OUTDIR = "../goal_models_ISO42001"
-SOURCE = "../gov_frameworks/ISO42001.json"
+OUTDIR = "../outputs/goal_models_JSON/goal_models_ISO42001"
+SOURCE = "../inputs/governance_frameworks/ISO42001.json"
 
 
 def leaf_node(leaf):

@@ -46,11 +46,11 @@ BATCH_SIZE = 64 # encoding batch size
 
 # Goal-model directories produced by the updated goal-model builders.
 GOAL_MODEL_DIRS = {
-    "ISO 27001": "../goal_models_ISO27001",
-    "ISO 42001": "../goal_models_ISO42001",
-    "NIST": "../goal_models_NIST",
-    "CIS": "../goal_models_CIS",
-    "AI-RMF": "../goal_models_AIRMF",
+    "ISO 27001": "../outputs/goal_models_JSON/goal_models_ISO27001",
+    "ISO 42001": "../outputs/goal_models_JSON/goal_models_ISO42001",
+    "NIST": "../outputs/goal_models_JSON/goal_models_NIST",
+    "CIS": "../outputs/goal_models_JSON/goal_models_CIS",
+    "AI-RMF": "../outputs/goal_models_JSON/goal_models_AIRMF",
 }
 
 # the output file suffix
@@ -71,8 +71,8 @@ INPUT_PATTERN = "*_leaf_goals_classified.json"
 #)
 
 # Single file names (strings) instead of tuples/lists
-D3FEND_CANDIDATE_FILES = "../d3fend_ontosecai_kb/d3fend.ttl"
-ONTOSECAI_CANDIDATE_FILES = "../d3fend_ontosecai_kb/ontosecai.rdf"
+D3FEND_CANDIDATE_FILES = "../inputs/mitigation_catalogs/d3fend.ttl"
+ONTOSECAI_CANDIDATE_FILES = "../inputs/mitigation_catalogs/ontosecai.rdf"
 
 D3F = Namespace("http://d3fend.mitre.org/ontologies/d3fend.owl#")
 HES = Namespace("http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#")
