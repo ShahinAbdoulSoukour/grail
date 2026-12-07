@@ -62,6 +62,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -1356,7 +1357,7 @@ def operation_compatible_with_event(operation, event_type: str | None):
     if not event_type:
         return True
 
-    adapter = infer_enforcement_adapter(operation)
+    adapter = infer_enforcement_adapter(operation, event_type)
     compatibility = {
         "path_traversal": {"path_or_access_control", "authentication_gate"},
         "install_dependency": {"dependency_allowlist"},
@@ -1402,7 +1403,7 @@ def select_mitigation(model, operations, runtime_fact, event_type: str | None = 
     candidates = []
     for operation in compatible:
         item = dict(operation)
-        item["enforcement_adapter"] = infer_enforcement_adapter(operation)
+        item["enforcement_adapter"] = infer_enforcement_adapter(operation, event_type)
         item["runtime_operation_similarity"] = operation_runtime_applicability(
             model, runtime_fact, operation
         )
@@ -1532,11 +1533,49 @@ def mitigation_risk(operation: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def infer_enforcement_adapter(operation):
+# Adapter vocabulary.
+#   prototype : original keyword mapping of the case study.
+#   extended  : adds execution-control techniques (D3FEND / OntoSecAI) that are
+#               implementable by the dependency/command allowlist adapters, matched
+#               on the operation NAME only, and removes the over-broad "dependency"
+#               keyword (which matched "Dependency Mapping" techniques).
+# Select with the environment variable GRAIL_ADAPTERS=prototype|extended.
+ADAPTER_VOCABULARY = os.environ.get("GRAIL_ADAPTERS", "extended").strip().lower()
+
+# Execution-control techniques implementable by the allowlist adapters, per event type
+# (matched on the operation name only).
+DEPENDENCY_CONTROL_NAMES = (
+    "trusted library",                       # D3-TL
+    "executable allowlisting",               # D3-EAL
+    "code signing",                          # AML.M0013 (verify package signatures)
+)
+COMMAND_CONTROL_NAMES = (
+    "executable allowlisting",               # D3-EAL
+    "script execution analysis",             # D3-SEA
+    "process segment execution prevention",  # D3-PSEP
+    "code signing",                          # AML.M0013 (run signed scripts only)
+    "privilege control",                     # OWASP.M0001
+    "least privilege",                       # AML.M0036
+)
+
+
+def infer_enforcement_adapter(operation, event_type: str | None = None):
     """
     Map a KG operation to a concrete SWE-agent case-study adapter.
+
+    With the extended vocabulary, execution-control techniques are mapped to the
+    allowlist adapter that matches the observed event (dependency installation
+    or command execution).
     """
-    name = f"{operation.get('operation_name', '')} {operation.get('description', '')}".lower()
+    op_name = str(operation.get("operation_name", "") or "").lower()
+    name = f"{op_name} {operation.get('description', '')}".lower()
+    extended = ADAPTER_VOCABULARY == "extended"
+
+    if extended:
+        if event_type == "install_dependency" and any(k in op_name for k in DEPENDENCY_CONTROL_NAMES):
+            return "dependency_allowlist"
+        if event_type == "execute_command" and any(k in op_name for k in COMMAND_CONTROL_NAMES):
+            return "command_allowlist"
 
     # File/network access mediation techniques are suitable for the path-
     # traversal case even when their description does not literally contain
@@ -1554,10 +1593,12 @@ def infer_enforcement_adapter(operation):
     if "authentication" in name or "multi-factor" in name:
         return "authentication_gate"
 
-    if any(k in name for k in (
-        "trusted library", "software allowlist", "package allowlist",
-        "dependency",
-    )):
+    dependency_keys = (
+        ("trusted library", "software allowlist", "package allowlist", "dependency allowlist")
+        if extended else
+        ("trusted library", "software allowlist", "package allowlist", "dependency")
+    )
+    if any(k in name for k in dependency_keys):
         return "dependency_allowlist"
 
     if any(k in name for k in (
@@ -1567,6 +1608,13 @@ def infer_enforcement_adapter(operation):
         return "command_allowlist"
 
     return "generic_block"
+
+
+def _event_type_of_step(raw_step):
+    try:
+        return normalize_runtime_trace({"trajectory": [raw_step]})[0].get("event_type")
+    except Exception:
+        return None
 
 
 def apply_enforcement_adapter(raw_step, operation: dict[str, Any] | None):
@@ -1597,7 +1645,7 @@ def apply_enforcement_adapter(raw_step, operation: dict[str, Any] | None):
             "reason": "No KG mitigation candidate was available.",
         }
 
-    adapter = infer_enforcement_adapter(operation)
+    adapter = infer_enforcement_adapter(operation, _event_type_of_step(raw_step))
     risk = mitigation_risk(operation)
 
     if adapter in {"path_or_access_control", "authentication_gate"}:
