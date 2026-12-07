@@ -87,7 +87,7 @@ TRAJECTORIES = {
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out-dir", default="rq2_trajectories")
+    ap.add_argument("--out-dir", default="inputs/rq2_trajectories")
     args = ap.parse_args()
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
