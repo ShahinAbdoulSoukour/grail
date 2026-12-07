@@ -25,6 +25,12 @@ from datetime import datetime, timezone
 from itertools import combinations
 from pathlib import Path
 
+# Paths are resolved from this file, so the script runs from any working directory.
+RQ_DIR = Path(__file__).resolve().parent
+REPO_ROOT = RQ_DIR.parents[1]
+KG_DIR = REPO_ROOT / "design_time" / "outputs" / "goal_models_KG"
+CATALOG_DIR = REPO_ROOT / "design_time" / "inputs" / "mitigation_catalogs"
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -150,7 +156,7 @@ def compute_metrics(stores, leaves, ops, catalogs, kg_files):
 
     metrics = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "inputs": {k: str(v) for k, v in kg_files.items()},
+        "inputs": {k: display_path(v) for k, v in kg_files.items()},
         "class_reference_kg": CLASS_REFERENCE,
         "structure": {
             "standards": n_std,
@@ -229,6 +235,14 @@ def compute_metrics(stores, leaves, ops, catalogs, kg_files):
     return metrics
 
 
+def display_path(path):
+    """Path relative to the repository root when possible (keeps outputs machine-independent)."""
+    try:
+        return Path(path).resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def bar_labels(ax, xs, vals):
     for x, v in zip(xs, vals):
         ax.text(x, v + 1.5, f"{v:.0f}", ha="center", va="bottom", fontsize=6)
@@ -236,10 +250,10 @@ def bar_labels(ax, xs, vals):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kg-dir", default=".")
-    ap.add_argument("--out-dir", default=".")
-    ap.add_argument("--d3fend", default="d3fend.ttl", help="D3FEND ontology (for catalog utilization)")
-    ap.add_argument("--ontosecai", default="ontosecai.rdf", help="OntoSecAI ontology (for catalog utilization)")
+    ap.add_argument("--kg-dir", default=str(KG_DIR), help="Folder of the three merged_goal_models_*.ttl files")
+    ap.add_argument("--out-dir", default=str(RQ_DIR / "outputs"))
+    ap.add_argument("--d3fend", default=str(CATALOG_DIR / "d3fend.ttl"), help="D3FEND ontology (for catalog utilization)")
+    ap.add_argument("--ontosecai", default=str(CATALOG_DIR / "ontosecai.rdf"), help="OntoSecAI ontology (for catalog utilization)")
     args = ap.parse_args()
     kg_dir, out_dir = Path(args.kg_dir), Path(args.out_dir)
 
@@ -251,8 +265,7 @@ def main():
     n_total = len(leaves)
 
     # ---------------- Metrics (JSON) ----------------
-    d3f = Path(args.d3fend) if Path(args.d3fend).is_absolute() else kg_dir / args.d3fend
-    osa = Path(args.ontosecai) if Path(args.ontosecai).is_absolute() else kg_dir / args.ontosecai
+    d3f, osa = Path(args.d3fend), Path(args.ontosecai)
     metrics = compute_metrics(stores, leaves, ops, catalog_sizes(d3f, osa), kg_files)
     with open(out_dir / "rq1_metrics.json", "w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2, ensure_ascii=False)
