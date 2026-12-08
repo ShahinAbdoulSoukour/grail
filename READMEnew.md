@@ -68,9 +68,6 @@ If both steps work, the artifact is functional.
 ---
 
 ## 4. Reproducing the evaluation
-
-> ⚠️ Several scripts write into the shipped reference-output folders by default. To compare your results with ours, pass `--out-dir` (RQ2) or commit or copy the shipped outputs first. A quick check afterwards is `git diff --stat`.
-
 ### 4.1 RQ1: coverage of the goal models
 
 ```shell
