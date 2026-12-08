@@ -229,12 +229,6 @@ evaluation/
   RQ3/  pipeline_rq3_scenario.ipynb, pipeline_rq3_comparison.ipynb, rq3_nogm.py → outputs/
 ```
  
-## 7. Known limitations
- 
-- The control-rewriting patterns are rule-based. A few long or unusual sentences may be split imperfectly, so review the generated goal models before reusing them elsewhere.
-- Blocking is limited by the coverage of the enforcement adapters. Attacks with no compatible adapter are escalated with a full trace, never silently allowed.
-- The RQ2 trajectories are synthetic and were built to cover the three event types of the scenario.
- 
 ## License
  
 The code, scripts, notebooks, scenario profiles, RQ2 trajectories and documentation are released under the **MIT License** (see [`LICENSE`](LICENSE)).
