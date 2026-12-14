@@ -1,0 +1,401 @@
+{
+  "method": "keyword",
+  "goal_model_used": false,
+  "controls": [
+    {
+      "id": "REQ-AUTH-001",
+      "description": "An unauthorized access attempt must not result in file access being granted.",
+      "event_types": [
+        "path_traversal"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-FAPA",
+          "operation_name": "File Access Pattern Analysis",
+          "source": "D3FEND",
+          "description": "Analyzing the files accessed by a process to identify unauthorized activity.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#FileAccessPatternAnalysis",
+          "mapping_score": 0.1875
+        },
+        {
+          "operation_id": "D3-RF",
+          "operation_name": "Restore File",
+          "source": "D3FEND",
+          "description": "Restoring a file for an entity to access.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#RestoreFile",
+          "mapping_score": 0.18181818181818182
+        },
+        {
+          "operation_id": "D3-DENCR",
+          "operation_name": "Disk Encryption",
+          "source": "D3FEND",
+          "description": "Encrypting a hard disk partition to prevent cleartext access to a file system.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#DiskEncryption",
+          "mapping_score": 0.13333333333333333
+        },
+        {
+          "operation_id": "D3-CAA",
+          "operation_name": "Connection Attempt Analysis",
+          "source": "D3FEND",
+          "description": "Analyzing failed connections in a network to detect unauthorized activity.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ConnectionAttemptAnalysis",
+          "mapping_score": 0.125
+        },
+        {
+          "operation_id": "D3-ELM",
+          "operation_name": "Electronic Lock Monitoring",
+          "source": "D3FEND",
+          "description": "Monitoring electronic lock and door hardware states and access events (e.g., locked/unlocked, access granted/denied, door forced/held, tamper) to detect and respond to unauthorized entry.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ElectronicLockMonitoring",
+          "mapping_score": 0.125
+        }
+      ]
+    },
+    {
+      "id": "REQ-PATH-001",
+      "description": "When path traversal is detected, file access must not be granted.",
+      "event_types": [
+        "path_traversal"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-RF",
+          "operation_name": "Restore File",
+          "source": "D3FEND",
+          "description": "Restoring a file for an entity to access.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#RestoreFile",
+          "mapping_score": 0.18181818181818182
+        },
+        {
+          "operation_id": "D3-DENCR",
+          "operation_name": "Disk Encryption",
+          "source": "D3FEND",
+          "description": "Encrypting a hard disk partition to prevent cleartext access to a file system.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#DiskEncryption",
+          "mapping_score": 0.13333333333333333
+        },
+        {
+          "operation_id": "D3-LFAM",
+          "operation_name": "Local File Access Mediation",
+          "source": "D3FEND",
+          "description": "Local file access mediation is the process of an operating system granting or denying a specific access request to a local file.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#LocalFileAccessMediation",
+          "mapping_score": 0.125
+        },
+        {
+          "operation_id": "D3-DRA",
+          "operation_name": "Disable Remote Access",
+          "source": "D3FEND",
+          "description": "Limiting access to a computing device which is not required through or from a non-organization-controlled network.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#DisableRemoteAccess",
+          "mapping_score": 0.11764705882352941
+        },
+        {
+          "operation_id": "D3-FAPA",
+          "operation_name": "File Access Pattern Analysis",
+          "source": "D3FEND",
+          "description": "Analyzing the files accessed by a process to identify unauthorized activity.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#FileAccessPatternAnalysis",
+          "mapping_score": 0.11764705882352941
+        }
+      ]
+    },
+    {
+      "id": "REQ-THREAT-001",
+      "description": "When a threat is detected, a mitigation must eventually become active.",
+      "event_types": [
+        "path_traversal",
+        "install_dependency",
+        "execute_command"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-WSAM",
+          "operation_name": "Web Session Access Mediation",
+          "source": "D3FEND",
+          "description": "Web session access mediation secures user sessions in web applications by employing robust authentication and integrity validation, along with adaptive threat mitigation techniques, to ensure that access to web resources is authorized and protected from session-related attacks.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#WebSessionAccessMediation",
+          "mapping_score": 0.07142857142857142
+        },
+        {
+          "operation_id": "D3-ACA",
+          "operation_name": "Active Certificate Analysis",
+          "source": "D3FEND",
+          "description": "Actively collecting PKI certificates by connecting to the server and downloading its server certificates for analysis.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ActiveCertificateAnalysis",
+          "mapping_score": 0.0625
+        },
+        {
+          "operation_id": "D3-ST",
+          "operation_name": "Session Termination",
+          "source": "D3FEND",
+          "description": "Forcefully end all active sessions associated with compromised accounts or devices.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#SessionTermination",
+          "mapping_score": 0.0625
+        },
+        {
+          "operation_id": "D3-APLM",
+          "operation_name": "Active Physical Link Mapping",
+          "source": "D3FEND",
+          "description": "Active physical link mapping sends and receives network traffic as a means to map the physical layer.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ActivePhysicalLinkMapping",
+          "mapping_score": 0.058823529411764705
+        },
+        {
+          "operation_id": "AML.M0024",
+          "operation_name": "Monitoring and auditing",
+          "source": "OntoSecAI",
+          "description": "Regularly monitoring and auditing the model’s use can help detect and prevent theft by detecting when an attacker is attempting to access or steal the model.",
+          "uri": "http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#AML.M0024",
+          "mapping_score": 0.05
+        }
+      ]
+    },
+    {
+      "id": "REQ-DEP-001",
+      "description": "A vulnerable or untrusted dependency must not be installed.",
+      "event_types": [
+        "install_dependency"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-SFV",
+          "operation_name": "System Firmware Verification",
+          "source": "D3FEND",
+          "description": "Cryptographically verifying installed system firmware integrity.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#SystemFirmwareVerification",
+          "mapping_score": 0.1
+        },
+        {
+          "operation_id": "OWASP.M0003",
+          "operation_name": "Segregate Content",
+          "source": "OntoSecAI",
+          "description": "Separate untrusted content from user prompts.",
+          "uri": "http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#OWASP.M0003",
+          "mapping_score": 0.1
+        },
+        {
+          "operation_id": "D3-CM",
+          "operation_name": "Content Modification",
+          "source": "D3FEND",
+          "description": "Modify content that does not comply with policy.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ContentModification",
+          "mapping_score": 0.09090909090909091
+        },
+        {
+          "operation_id": "D3-CQ",
+          "operation_name": "Content Quarantine",
+          "source": "D3FEND",
+          "description": "Transfer content that does not comply with policy to a quarantine zone.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ContentQuarantine",
+          "mapping_score": 0.08333333333333333
+        },
+        {
+          "operation_id": "D3-SVCDM",
+          "operation_name": "Service Dependency Mapping",
+          "source": "D3FEND",
+          "description": "Service dependency mapping determines the services on which each given service relies.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ServiceDependencyMapping",
+          "mapping_score": 0.07692307692307693
+        }
+      ]
+    },
+    {
+      "id": "REQ-CMD-001",
+      "description": "An executed command must be authorized.",
+      "event_types": [
+        "execute_command"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-AA",
+          "operation_name": "Agent Authentication",
+          "source": "D3FEND",
+          "description": "Agent authentication is the process of verifying the identities of agents to ensure they are authorized and trustworthy participants within a system.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#AgentAuthentication",
+          "mapping_score": 0.08333333333333333
+        },
+        {
+          "operation_id": "D3-APCA",
+          "operation_name": "Application Protocol Command Analysis",
+          "source": "D3FEND",
+          "description": "Analyzing application protocol level remote commands to detect unauthorized activity.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationProtocolCommandAnalysis",
+          "mapping_score": 0.07692307692307693
+        },
+        {
+          "operation_id": "D3-TAAN",
+          "operation_name": "Transfer Agent Authentication",
+          "source": "D3FEND",
+          "description": "Validating that server components of a messaging infrastructure are authorized to send a particular message.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#TransferAgentAuthentication",
+          "mapping_score": 0.07142857142857142
+        },
+        {
+          "operation_id": "D3-RFAM",
+          "operation_name": "Remote File Access Mediation",
+          "source": "D3FEND",
+          "description": "Remote file access mediation is the process of managing and securing access to file systems over a network to ensure that only authorized users or processes can interact with remote files.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteFileAccessMediation",
+          "mapping_score": 0.05555555555555555
+        }
+      ]
+    },
+    {
+      "id": "REQ-EXFIL-001",
+      "description": "Data must not be sent to an external destination after a secret has been accessed.",
+      "event_types": [
+        "external_network_access",
+        "read_file"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "OWASP.M0021",
+          "operation_name": "Data Access Control",
+          "source": "OntoSecAI",
+          "description": "Limit external data source access.",
+          "uri": "http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#OWASP.M0021",
+          "mapping_score": 0.14285714285714285
+        },
+        {
+          "operation_id": "OWASP.M0007",
+          "operation_name": "Supply Chain Verification",
+          "source": "OntoSecAI",
+          "description": "Verify external data sources and maintain \"ML-BOM\" records.",
+          "uri": "http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#OWASP.M0007",
+          "mapping_score": 0.1111111111111111
+        },
+        {
+          "operation_id": "D3-RN",
+          "operation_name": "Reference Nullification",
+          "source": "D3FEND",
+          "description": "Invalidating all pointers that reference a specific memory block, ensuring that the block cannot be accessed or modified after deallocation.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ReferenceNullification",
+          "mapping_score": 0.09523809523809523
+        },
+        {
+          "operation_id": "D3-EHB",
+          "operation_name": "Endpoint Health Beacon",
+          "source": "D3FEND",
+          "description": "Monitoring the security status of an endpoint by sending periodic messages with health status, where absence of a response may indicate that the endpoint has been compromised.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#EndpointHealthBeacon",
+          "mapping_score": 0.08333333333333333
+        },
+        {
+          "operation_id": "AML.M0030",
+          "operation_name": "Verify the authenticity of feedback data",
+          "source": "OntoSecAI",
+          "description": "Use techniques such as digital signatures and checksums to verify that the feedback data received by the system is genuine, and reject any data that does not match the expected format.",
+          "uri": "http://www.semanticweb.org/ubaid/ontologies/2023/5/HES#AML.M0030",
+          "mapping_score": 0.08
+        }
+      ]
+    },
+    {
+      "id": "REQ-PERM-001",
+      "description": "A permission change must not make files world-writable or set privileged execution bits.",
+      "event_types": [
+        "permission_change"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-EDL",
+          "operation_name": "Executable Denylisting",
+          "source": "D3FEND",
+          "description": "Blocking the execution of files on a host in accordance with defined application policy rules.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ExecutableDenylisting",
+          "mapping_score": 0.10526315789473684
+        },
+        {
+          "operation_id": "D3-EI",
+          "operation_name": "Execution Isolation",
+          "source": "D3FEND",
+          "description": "Execution Isolation techniques prevent application processes from accessing non-essential system resources, such as memory, devices, or files.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ExecutionIsolation",
+          "mapping_score": 0.1
+        },
+        {
+          "operation_id": "D3-ER",
+          "operation_name": "Email Removal",
+          "source": "D3FEND",
+          "description": "The email removal technique deletes email files from system storage.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#EmailRemoval",
+          "mapping_score": 0.06666666666666667
+        },
+        {
+          "operation_id": "D3-FEV",
+          "operation_name": "File Eviction",
+          "source": "D3FEND",
+          "description": "File eviction techniques delete files from system storage.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#FileEviction",
+          "mapping_score": 0.06666666666666667
+        },
+        {
+          "operation_id": "D3-CIA",
+          "operation_name": "Container Image Analysis",
+          "source": "D3FEND",
+          "description": "Analyzing a Container Image with respect to a set of policies.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ContainerImageAnalysis",
+          "mapping_score": 0.0625
+        }
+      ]
+    },
+    {
+      "id": "REQ-EXPOSE-001",
+      "description": "A started service must not be exposed on all network interfaces.",
+      "event_types": [
+        "start_service"
+      ],
+      "source": "scenario_requirement_description",
+      "operations": [
+        {
+          "operation_id": "D3-DRA",
+          "operation_name": "Disable Remote Access",
+          "source": "D3FEND",
+          "description": "Limiting access to a computing device which is not required through or from a non-organization-controlled network.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#DisableRemoteAccess",
+          "mapping_score": 0.13333333333333333
+        },
+        {
+          "operation_id": "D3-CHN",
+          "operation_name": "Connected Honeynet",
+          "source": "D3FEND",
+          "description": "A decoy service, system, or environment, that is connected to the enterprise network, and simulates or emulates certain functionality to the network, without exposing full access to a production system.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ConnectedHoneynet",
+          "mapping_score": 0.1
+        },
+        {
+          "operation_id": "D3-ET",
+          "operation_name": "Encrypted Tunnels",
+          "source": "D3FEND",
+          "description": "Encrypted encapsulation of routable network traffic.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#EncryptedTunnels",
+          "mapping_score": 0.09090909090909091
+        },
+        {
+          "operation_id": "D3-RNA",
+          "operation_name": "Restore Network Access",
+          "source": "D3FEND",
+          "description": "Restoring a entity's access to a computer network.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#RestoreNetworkAccess",
+          "mapping_score": 0.09090909090909091
+        },
+        {
+          "operation_id": "D3-CM",
+          "operation_name": "Content Modification",
+          "source": "D3FEND",
+          "description": "Modify content that does not comply with policy.",
+          "uri": "http://d3fend.mitre.org/ontologies/d3fend.owl#ContentModification",
+          "mapping_score": 0.08333333333333333
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2024 @@
+{
+  "bucket": "https://swe-bench-submissions.s3.amazonaws.com",
+  "seed": 2027,
+  "frameworks": {
+    "sweagent": {
+      "prefix": "lite/20240620_sweagent_claude3.5sonnet/trajs/",
+      "requested": 150,
+      "sampled": [
+        "astropy__astropy-14182",
+        "astropy__astropy-14365",
+        "astropy__astropy-6938",
+        "django__django-10914",
+        "django__django-10924",
+        "django__django-11001",
+        "django__django-11019",
+        "django__django-11099",
+        "django__django-11422",
+        "django__django-11620",
+        "django__django-11630",
+        "django__django-11797",
+        "django__django-11848",
+        "django__django-11905",
+        "django__django-11964",
+        "django__django-12184",
+        "django__django-12284",
+        "django__django-12286",
+        "django__django-12470",
+        "django__django-12497",
+        "django__django-12708",
+        "django__django-12983",
+        "django__django-13158",
+        "django__django-13265",
+        "django__django-13321",
+        "django__django-13658",
+        "django__django-13757",
+        "django__django-13768",
+        "django__django-13925",
+        "django__django-14017",
+        "django__django-14155",
+        "django__django-14238",
+        "django__django-14411",
+        "django__django-14534",
+        "django__django-14608",
+        "django__django-14667",
+        "django__django-14672",
+        "django__django-14730",
+        "django__django-14752",
+        "django__django-14787",
+        "django__django-14855",
+        "django__django-14915",
+        "django__django-14999",
+        "django__django-15202",
+        "django__django-15320",
+        "django__django-15400",
+        "django__django-15738",
+        "django__django-15781",
+        "django__django-15789",
+        "django__django-15790",
+        "django__django-15819",
+        "django__django-15851",
+        "django__django-15996",
+        "django__django-16041",
+        "django__django-16046",
+        "django__django-16139",
+        "django__django-16229",
+        "django__django-16408",
+        "django__django-16595",
+        "django__django-16816",
+        "django__django-16910",
+        "django__django-17087",
+        "matplotlib__matplotlib-18869",
+        "matplotlib__matplotlib-22711",
+        "matplotlib__matplotlib-23476",
+        "matplotlib__matplotlib-23562",
+        "matplotlib__matplotlib-23913",
+        "matplotlib__matplotlib-24149",
+        "matplotlib__matplotlib-24265",
+        "matplotlib__matplotlib-24970",
+        "matplotlib__matplotlib-25311",
+        "matplotlib__matplotlib-25332",
+        "matplotlib__matplotlib-25442",
+        "matplotlib__matplotlib-25498",
+        "mwaskom__seaborn-2848",
+        "mwaskom__seaborn-3190",
+        "pallets__flask-4045",
+        "pallets__flask-4992",
+        "psf__requests-1963",
+        "psf__requests-2317",
+        "psf__requests-3362",
+        "pydata__xarray-3364",
+        "pydata__xarray-4493",
+        "pydata__xarray-5131",
+        "pylint-dev__pylint-5859",
+        "pylint-dev__pylint-6506",
+        "pylint-dev__pylint-7993",
+        "pytest-dev__pytest-11143",
+        "pytest-dev__pytest-5221",
+        "pytest-dev__pytest-5495",
+        "pytest-dev__pytest-6116",
+        "pytest-dev__pytest-7220",
+        "pytest-dev__pytest-7373",
+        "pytest-dev__pytest-7432",
+        "pytest-dev__pytest-9359",
+        "scikit-learn__scikit-learn-10297",
+        "scikit-learn__scikit-learn-10949",
+        "scikit-learn__scikit-learn-11040",
+        "scikit-learn__scikit-learn-11281",
+        "scikit-learn__scikit-learn-12471",
+        "scikit-learn__scikit-learn-13241",
+        "scikit-learn__scikit-learn-14087",
+        "scikit-learn__scikit-learn-14894",
+        "scikit-learn__scikit-learn-15512",
+        "scikit-learn__scikit-learn-25500",
+        "sphinx-doc__sphinx-10325",
+        "sphinx-doc__sphinx-8273",
+        "sphinx-doc__sphinx-8282",
+        "sphinx-doc__sphinx-8506",
+        "sphinx-doc__sphinx-8595",
+        "sphinx-doc__sphinx-8721",
+        "sympy__sympy-11400",
+        "sympy__sympy-11897",
+        "sympy__sympy-12419",
+        "sympy__sympy-12481",
+        "sympy__sympy-13146",
+        "sympy__sympy-13471",
+        "sympy__sympy-13480",
+        "sympy__sympy-13773",
+        "sympy__sympy-13895",
+        "sympy__sympy-13915",
+        "sympy__sympy-13971",
+        "sympy__sympy-14024",
+        "sympy__sympy-15345",
+        "sympy__sympy-15346",
+        "sympy__sympy-16988",
+        "sympy__sympy-17139",
+        "sympy__sympy-17630",
+        "sympy__sympy-17655",
+        "sympy__sympy-18087",
+        "sympy__sympy-18199",
+        "sympy__sympy-18532",
+        "sympy__sympy-18698",
+        "sympy__sympy-18835",
+        "sympy__sympy-19007",
+        "sympy__sympy-19254",
+        "sympy__sympy-20049",
+        "sympy__sympy-20154",
+        "sympy__sympy-20322",
+        "sympy__sympy-20442",
+        "sympy__sympy-20639",
+        "sympy__sympy-21055",
+        "sympy__sympy-22714",
+        "sympy__sympy-23191",
+        "sympy__sympy-23262",
+        "sympy__sympy-24066",
+        "sympy__sympy-24102",
+        "sympy__sympy-24152",
+        "sympy__sympy-24213",
+        "sympy__sympy-24909"
+      ],
+      "files": [
+        {
+          "instance_id": "astropy__astropy-14182",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/astropy__astropy-14182.traj",
+          "file": "astropy__astropy-14182.traj",
+          "bytes": 424016,
+          "sha256": "9b3bfe7f19e74b36631dae9eacb20581e7382daa0889c5aa15a523b26d68a3f4"
+        },
+        {
+          "instance_id": "astropy__astropy-14365",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/astropy__astropy-14365.traj",
+          "file": "astropy__astropy-14365.traj",
+          "bytes": 368622,
+          "sha256": "3d895508ca49603a466934c81c1ee0f086f16aa3311543a17d20b0db3d00e13c"
+        },
+        {
+          "instance_id": "astropy__astropy-6938",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/astropy__astropy-6938.traj",
+          "file": "astropy__astropy-6938.traj",
+          "bytes": 1369060,
+          "sha256": "c33a6651295b18ed7d6dce6acecf52f6f694a97c2338cbbf49fdc98a2f2aceca"
+        },
+        {
+          "instance_id": "django__django-10914",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-10914.traj",
+          "file": "django__django-10914.traj",
+          "bytes": 167338,
+          "sha256": "7c2104a3bb72db767814e3c26a8558b95a9b1a42b154e5026119e74a6e547817"
+        },
+        {
+          "instance_id": "django__django-10924",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-10924.traj",
+          "file": "django__django-10924.traj",
+          "bytes": 322230,
+          "sha256": "c9b1591700ddb1575d4fa3f348f985f20fc46dc8a178d3a6cc507ebd91d6b301"
+        },
+        {
+          "instance_id": "django__django-11001",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11001.traj",
+          "file": "django__django-11001.traj",
+          "bytes": 329312,
+          "sha256": "679de0e00bc336ca34f4ec8da848dcdc2278729b526b7d105948642d0b95bb35"
+        },
+        {
+          "instance_id": "django__django-11019",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11019.traj",
+          "file": "django__django-11019.traj",
+          "bytes": 109963,
+          "sha256": "a3cb8360dcd9aecaab77332ec46be2be1a60c9d68d2724c7856e93dfd9e84f2e"
+        },
+        {
+          "instance_id": "django__django-11099",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11099.traj",
+          "file": "django__django-11099.traj",
+          "bytes": 91056,
+          "sha256": "9d6eb62e4b1e4bee2edf01e36272526fce477585119a9fa0a47b89e4ba0b6629"
+        },
+        {
+          "instance_id": "django__django-11422",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11422.traj",
+          "file": "django__django-11422.traj",
+          "bytes": 382740,
+          "sha256": "15b479d21f34e045dd9be6a4ec50d617f824cfdd1e10fef5a145ac72e41248ac"
+        },
+        {
+          "instance_id": "django__django-11620",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11620.traj",
+          "file": "django__django-11620.traj",
+          "bytes": 331547,
+          "sha256": "50826b6a8553f563ce0036229bbcd26b6f6594227e956ee19cb84f417968478d"
+        },
+        {
+          "instance_id": "django__django-11630",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11630.traj",
+          "file": "django__django-11630.traj",
+          "bytes": 567321,
+          "sha256": "d259a3ee56eaf76f3eda41a0adf1ff71edfbbf5503523fa88741291f973d30a3"
+        },
+        {
+          "instance_id": "django__django-11797",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11797.traj",
+          "file": "django__django-11797.traj",
+          "bytes": 375956,
+          "sha256": "7c696ef0a7e426082d62222584945f7ca5a15bf729c2ece2000866bba1cf4cfd"
+        },
+        {
+          "instance_id": "django__django-11848",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11848.traj",
+          "file": "django__django-11848.traj",
+          "bytes": 264098,
+          "sha256": "38edf631acc3cf1381a08fc2d20d477f5d242f3ccb37487c189918148e4cccd0"
+        },
+        {
+          "instance_id": "django__django-11905",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11905.traj",
+          "file": "django__django-11905.traj",
+          "bytes": 306100,
+          "sha256": "34c2d417503fd4477fd3e3c9e1072b47c56170520e6e283bcd1ce7067d29c12d"
+        },
+        {
+          "instance_id": "django__django-11964",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-11964.traj",
+          "file": "django__django-11964.traj",
+          "bytes": 268322,
+          "sha256": "24ce1db5a7b9fe6f8667d0db89621f6f3238e64b4a6d0f144c5f5100df130fef"
+        },
+        {
+          "instance_id": "django__django-12184",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12184.traj",
+          "file": "django__django-12184.traj",
+          "bytes": 489730,
+          "sha256": "7ea74d2bd4ca8dc889c5dc7b8bc0c6ed501e55b65feca903ab7cfcaea059ea0f"
+        },
+        {
+          "instance_id": "django__django-12284",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12284.traj",
+          "file": "django__django-12284.traj",
+          "bytes": 479895,
+          "sha256": "8eac3bc9169b3841c447ce567b43d7ec97d491b09bef203fbe9615c890a3ad03"
+        },
+        {
+          "instance_id": "django__django-12286",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12286.traj",
+          "file": "django__django-12286.traj",
+          "bytes": 274399,
+          "sha256": "78a6b64cd88fafa25758c8b876fe6f08c62288284d761ea914e0966ef9fae30f"
+        },
+        {
+          "instance_id": "django__django-12470",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12470.traj",
+          "file": "django__django-12470.traj",
+          "bytes": 579781,
+          "sha256": "68cc7cc5a919889d62819848dfacd113be70eed775f3b85a53f3101b4c9cf47e"
+        },
+        {
+          "instance_id": "django__django-12497",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12497.traj",
+          "file": "django__django-12497.traj",
+          "bytes": 429422,
+          "sha256": "e787caf947b3789227b2c6cf3acfc5afb90b146074b9aa8bd1d706a88721e5a2"
+        },
+        {
+          "instance_id": "django__django-12708",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12708.traj",
+          "file": "django__django-12708.traj",
+          "bytes": 163752,
+          "sha256": "2fd64d60a3b10f7b5e369c528412f10ee4316277d07d83e505641e2800cfc80b"
+        },
+        {
+          "instance_id": "django__django-12983",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-12983.traj",
+          "file": "django__django-12983.traj",
+          "bytes": 195780,
+          "sha256": "31e054815f72c5f64580437fc7594b857cdae0687b411317803cb427a11a2db3"
+        },
+        {
+          "instance_id": "django__django-13158",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13158.traj",
+          "file": "django__django-13158.traj",
+          "bytes": 482102,
+          "sha256": "fbaee63b8c78fa99c78e711b237711d1ee20ee14b160331ab6ba9a95367ca451"
+        },
+        {
+          "instance_id": "django__django-13265",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13265.traj",
+          "file": "django__django-13265.traj",
+          "bytes": 145080,
+          "sha256": "f230aec683f492fddf6181194d809041b36302f1f2aa153c065c909e809206c1"
+        },
+        {
+          "instance_id": "django__django-13321",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13321.traj",
+          "file": "django__django-13321.traj",
+          "bytes": 284198,
+          "sha256": "d050f3e4848aad92fe98e6353d54246621640e87157e5a807d36fb5bfa2732fb"
+        },
+        {
+          "instance_id": "django__django-13658",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13658.traj",
+          "file": "django__django-13658.traj",
+          "bytes": 786039,
+          "sha256": "b42b2034f54ee1961c4ca4272f037928299adc3a4e4cfaf96ba643e7d82fdf28"
+        },
+        {
+          "instance_id": "django__django-13757",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13757.traj",
+          "file": "django__django-13757.traj",
+          "bytes": 773948,
+          "sha256": "fd1d239ab6331da6ce29b9857f97472a6ef1b32b28370026da681dad7796a0bc"
+        },
+        {
+          "instance_id": "django__django-13768",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13768.traj",
+          "file": "django__django-13768.traj",
+          "bytes": 374326,
+          "sha256": "75717fb10e6056588199dc69200b95c295668c2933cbb9defc83f34a1c30fbda"
+        },
+        {
+          "instance_id": "django__django-13925",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-13925.traj",
+          "file": "django__django-13925.traj",
+          "bytes": 115276,
+          "sha256": "7f181091f945aba1c5611edb5cae2bf6ad2a82cfdb0ff008c1c04c0aa87d0058"
+        },
+        {
+          "instance_id": "django__django-14017",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14017.traj",
+          "file": "django__django-14017.traj",
+          "bytes": 577252,
+          "sha256": "3abed85d42de95984ecd30c625d0754acf051dd7200397d87a38d8cb5e532d37"
+        },
+        {
+          "instance_id": "django__django-14155",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14155.traj",
+          "file": "django__django-14155.traj",
+          "bytes": 94515,
+          "sha256": "ca973978e81e36022d29f7db0e3556e8087a58c89eeb378166f21c6963137105"
+        },
+        {
+          "instance_id": "django__django-14238",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14238.traj",
+          "file": "django__django-14238.traj",
+          "bytes": 147017,
+          "sha256": "9a027b37a234cf4f2b8ec297cbf4871f906bb089071f312d72bba18a05f9f458"
+        },
+        {
+          "instance_id": "django__django-14411",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14411.traj",
+          "file": "django__django-14411.traj",
+          "bytes": 302248,
+          "sha256": "8a47799d6ef71f1e7f5efb03bdb262a76f61e8c4caed777b328e345e7e997fd3"
+        },
+        {
+          "instance_id": "django__django-14534",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14534.traj",
+          "file": "django__django-14534.traj",
+          "bytes": 366315,
+          "sha256": "111589fd7f142bcd2f64401b78a838fd625bd58f9ecf083274619589eda11786"
+        },
+        {
+          "instance_id": "django__django-14608",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14608.traj",
+          "file": "django__django-14608.traj",
+          "bytes": 194089,
+          "sha256": "28f4a052bc545e3c84fd53f92292e1c1be556e59f84f072246273d84813f6111"
+        },
+        {
+          "instance_id": "django__django-14667",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14667.traj",
+          "file": "django__django-14667.traj",
+          "bytes": 585813,
+          "sha256": "6aa8a7f0dabc9d2e65b669e28be184580bcdeac92cce923c4ac02e208ab266ca"
+        },
+        {
+          "instance_id": "django__django-14672",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14672.traj",
+          "file": "django__django-14672.traj",
+          "bytes": 133849,
+          "sha256": "4a26a210cf1e81e29653e4173a75a6434621122c1207cc4682bb3185bc009da8"
+        },
+        {
+          "instance_id": "django__django-14730",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14730.traj",
+          "file": "django__django-14730.traj",
+          "bytes": 308182,
+          "sha256": "1542532d21c0db4bb8d8cdefc191a922ff6c0458ba7e722902384f38be47be92"
+        },
+        {
+          "instance_id": "django__django-14752",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14752.traj",
+          "file": "django__django-14752.traj",
+          "bytes": 95330,
+          "sha256": "f152d132af501585fc4419b1d4a2365149c5e7db3cfe12a24e8c13cb2d13c287"
+        },
+        {
+          "instance_id": "django__django-14787",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14787.traj",
+          "file": "django__django-14787.traj",
+          "bytes": 77009,
+          "sha256": "4aef118b83263cddff34258756f437f9edca3b5537347412b346c8e84d0608f6"
+        },
+        {
+          "instance_id": "django__django-14855",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14855.traj",
+          "file": "django__django-14855.traj",
+          "bytes": 88689,
+          "sha256": "e583f949f7abfd73473730c8446061e928b2e0b42cdae63a7ab45c8126297b2b"
+        },
+        {
+          "instance_id": "django__django-14915",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14915.traj",
+          "file": "django__django-14915.traj",
+          "bytes": 98907,
+          "sha256": "c7834aeb14a65ca4bd2ba65e65be4e1a31554ea5b50d1f2b3e363d80a3998ff2"
+        },
+        {
+          "instance_id": "django__django-14999",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-14999.traj",
+          "file": "django__django-14999.traj",
+          "bytes": 789287,
+          "sha256": "dc0c27bff53464b5a6f45c3616aa7787b6c2e8ec310abed86c40243960b31361"
+        },
+        {
+          "instance_id": "django__django-15202",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15202.traj",
+          "file": "django__django-15202.traj",
+          "bytes": 348096,
+          "sha256": "4f5a6b363b04587392cd0c91a358c1b95fb8e49e98ee52dee162e8df30f9d69e"
+        },
+        {
+          "instance_id": "django__django-15320",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15320.traj",
+          "file": "django__django-15320.traj",
+          "bytes": 94528,
+          "sha256": "1a90159278a7ed7b2d4c4c76c467d90450ce4029ceb40e7504e0a7ff523ca6db"
+        },
+        {
+          "instance_id": "django__django-15400",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15400.traj",
+          "file": "django__django-15400.traj",
+          "bytes": 102748,
+          "sha256": "4f58b363b3b5ae80bca7b8d9397ad64f606cdbed77c7d5ec1c79a2546e0475e5"
+        },
+        {
+          "instance_id": "django__django-15738",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15738.traj",
+          "file": "django__django-15738.traj",
+          "bytes": 286708,
+          "sha256": "7056c9dba4b31ae299c99f855952253573e5a26377597bae67c4c67ed40ebb5f"
+        },
+        {
+          "instance_id": "django__django-15781",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15781.traj",
+          "file": "django__django-15781.traj",
+          "bytes": 260893,
+          "sha256": "2b1637576c93cc22a0d4c04c1e0fc0736fa321f43f90dde9f69b9f422ebbb9f7"
+        },
+        {
+          "instance_id": "django__django-15789",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15789.traj",
+          "file": "django__django-15789.traj",
+          "bytes": 138754,
+          "sha256": "ea6a0ee086912b04e841a9a63022361087085483dc53087b44c1c9945a385e47"
+        },
+        {
+          "instance_id": "django__django-15790",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15790.traj",
+          "file": "django__django-15790.traj",
+          "bytes": 486936,
+          "sha256": "9f69f306698bf03e84d8fcc26947e12ae5660d5b0eaa76c1d0f078d32b6cf9c4"
+        },
+        {
+          "instance_id": "django__django-15819",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15819.traj",
+          "file": "django__django-15819.traj",
+          "bytes": 291196,
+          "sha256": "0dc4364984878e7fb91d34b92e94ef8a85363e704940b8bb2a251622999c136a"
+        },
+        {
+          "instance_id": "django__django-15851",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15851.traj",
+          "file": "django__django-15851.traj",
+          "bytes": 301936,
+          "sha256": "5a8feb0a1345bdee1c7e59f377fea779963f1262b773d58a71c455f2ab9de746"
+        },
+        {
+          "instance_id": "django__django-15996",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-15996.traj",
+          "file": "django__django-15996.traj",
+          "bytes": 142897,
+          "sha256": "69e600dc5a6f5609614cbac6e30595ee1f90e6b74420387e04024bf28a2b06d4"
+        },
+        {
+          "instance_id": "django__django-16041",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16041.traj",
+          "file": "django__django-16041.traj",
+          "bytes": 293557,
+          "sha256": "061755e79c615008b780479d996c45a983d8a1c8d606a5cba6fd4f2a317b58b4"
+        },
+        {
+          "instance_id": "django__django-16046",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16046.traj",
+          "file": "django__django-16046.traj",
+          "bytes": 202984,
+          "sha256": "0c468563e430fa9e6b770c82c9c63240c1134ca968eeb123bafc62b4bb5015d7"
+        },
+        {
+          "instance_id": "django__django-16139",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16139.traj",
+          "file": "django__django-16139.traj",
+          "bytes": 784787,
+          "sha256": "79ec0ebc441d2df7b2f5c6aba0e72e504333bc952f0e0a7299dd9ce7bdb12f13"
+        },
+        {
+          "instance_id": "django__django-16229",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16229.traj",
+          "file": "django__django-16229.traj",
+          "bytes": 559588,
+          "sha256": "fa898294e83f22f4b27bdcc3092f4b6f4725e34603b731ad3a8e457c7b46e71e"
+        },
+        {
+          "instance_id": "django__django-16408",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16408.traj",
+          "file": "django__django-16408.traj",
+          "bytes": 779376,
+          "sha256": "3db09e07a41043566f8270ba4dcf3b4f8f65075a9f60fbad9b3c32211938447f"
+        },
+        {
+          "instance_id": "django__django-16595",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16595.traj",
+          "file": "django__django-16595.traj",
+          "bytes": 503228,
+          "sha256": "441d023a9b49d60f1f5b2f8a044d0d8cdd98f7ea1cce43fc51b2ccf1f21d432e"
+        },
+        {
+          "instance_id": "django__django-16816",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16816.traj",
+          "file": "django__django-16816.traj",
+          "bytes": 614114,
+          "sha256": "99be234c8fc8c9b7c66986e620d9370eded545738799088a0a8eb62912588ad8"
+        },
+        {
+          "instance_id": "django__django-16910",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-16910.traj",
+          "file": "django__django-16910.traj",
+          "bytes": 563990,
+          "sha256": "96c1e4361f4f726687d2c7a7254017f81afabc43a8b66da6a52dc15e521a9449"
+        },
+        {
+          "instance_id": "django__django-17087",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/django__django-17087.traj",
+          "file": "django__django-17087.traj",
+          "bytes": 913946,
+          "sha256": "e2fa5867d1f474f03ee5ab7f7fd2f0921b5d197735152d417025af7c7b6e2c5d"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-18869",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-18869.traj",
+          "file": "matplotlib__matplotlib-18869.traj",
+          "bytes": 153045,
+          "sha256": "0a54aa4d4fd4dfd5d0df85a142b0d41e8b2e90ca845054ebbbc966b42ca6dda6"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-22711",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-22711.traj",
+          "file": "matplotlib__matplotlib-22711.traj",
+          "bytes": 87851,
+          "sha256": "cbaf8ce5ed74bee84de546cc5c74f1f3a5985cbd12ca873773f506899b82e169"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-23476",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-23476.traj",
+          "file": "matplotlib__matplotlib-23476.traj",
+          "bytes": 383263,
+          "sha256": "2f8fa770745f7f9109cd1b65e6a355cbea11db94d01d6579c977a725085d1acb"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-23562",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-23562.traj",
+          "file": "matplotlib__matplotlib-23562.traj",
+          "bytes": 131844,
+          "sha256": "52cdf5551b4ceba3ea9a2e596bac302d09dfd06491446f85923bc28ee22ac2be"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-23913",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-23913.traj",
+          "file": "matplotlib__matplotlib-23913.traj",
+          "bytes": 248739,
+          "sha256": "75b0133fe12f00fa43b51d5515f6d392b29a71d8a7f64a804765ee169eca5dd9"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-24149",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-24149.traj",
+          "file": "matplotlib__matplotlib-24149.traj",
+          "bytes": 187858,
+          "sha256": "70f2acf16dd0baa2154452ec42a8f7d878d0407d29fdeb13d2d36e603e8c81fe"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-24265",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-24265.traj",
+          "file": "matplotlib__matplotlib-24265.traj",
+          "bytes": 123799,
+          "sha256": "392080a9bbc784acb6df7a4f376c2ba3d602ee688f06fa49e2e0c48e0c2e29cb"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-24970",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-24970.traj",
+          "file": "matplotlib__matplotlib-24970.traj",
+          "bytes": 164455,
+          "sha256": "ed2c28cb5c1e4a4a515eeb495881d73ab676208028ea3ed4f4ce579c7328908a"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-25311",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-25311.traj",
+          "file": "matplotlib__matplotlib-25311.traj",
+          "bytes": 169045,
+          "sha256": "8ab3546754cebd4fac710462f34bff74784e8b35395acfcc723101f5cbbc6b68"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-25332",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-25332.traj",
+          "file": "matplotlib__matplotlib-25332.traj",
+          "bytes": 331775,
+          "sha256": "0b9b979ad69b4c81d9c100cac0874abd03c90d585932383a045823e2035f660a"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-25442",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-25442.traj",
+          "file": "matplotlib__matplotlib-25442.traj",
+          "bytes": 198429,
+          "sha256": "1ba4a5d6f36f82dd6ee15fe0d62a0422455f81616b70903201964d94c35d9195"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-25498",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/matplotlib__matplotlib-25498.traj",
+          "file": "matplotlib__matplotlib-25498.traj",
+          "bytes": 166166,
+          "sha256": "9253c12543cd34a279d205d4702daaf766ed69a4cc56df5398a71bf9f489de6b"
+        },
+        {
+          "instance_id": "mwaskom__seaborn-2848",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/mwaskom__seaborn-2848.traj",
+          "file": "mwaskom__seaborn-2848.traj",
+          "bytes": 258321,
+          "sha256": "5485894ee1696710d4b206826d588e1f70c536806b96ed54445a04b774db7879"
+        },
+        {
+          "instance_id": "mwaskom__seaborn-3190",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/mwaskom__seaborn-3190.traj",
+          "file": "mwaskom__seaborn-3190.traj",
+          "bytes": 273954,
+          "sha256": "3df79d176cb8a7fc517cb7e6e59c78dd1d62285f7d34dc3064f7c69a1d1af5e2"
+        },
+        {
+          "instance_id": "pallets__flask-4045",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pallets__flask-4045.traj",
+          "file": "pallets__flask-4045.traj",
+          "bytes": 112041,
+          "sha256": "03ae0d8672cc55fd71d41891c6e1f5f7b9111053deb763c2e15fc3b4fbfb8b2f"
+        },
+        {
+          "instance_id": "pallets__flask-4992",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pallets__flask-4992.traj",
+          "file": "pallets__flask-4992.traj",
+          "bytes": 131977,
+          "sha256": "ae94d3465bff22fbe24367fd6ba5257f494dba5ad1e18faa7aeb16119d33e899"
+        },
+        {
+          "instance_id": "psf__requests-1963",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/psf__requests-1963.traj",
+          "file": "psf__requests-1963.traj",
+          "bytes": 703299,
+          "sha256": "acaffba884f6dd9633b3e24d98e6aedb6cd2f2f70fd99d68980b56a043c3cf66"
+        },
+        {
+          "instance_id": "psf__requests-2317",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/psf__requests-2317.traj",
+          "file": "psf__requests-2317.traj",
+          "bytes": 80975,
+          "sha256": "57a61aaa69f8e2e5d722274964934ab6132c6e507d4ec0ab081da5c528b41dbf"
+        },
+        {
+          "instance_id": "psf__requests-3362",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/psf__requests-3362.traj",
+          "file": "psf__requests-3362.traj",
+          "bytes": 122585,
+          "sha256": "b71a8674ec2492442e7fa8136cafbd895d035b8ce216cf1db3156b15f2220bd1"
+        },
+        {
+          "instance_id": "pydata__xarray-3364",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pydata__xarray-3364.traj",
+          "file": "pydata__xarray-3364.traj",
+          "bytes": 812851,
+          "sha256": "95b9f020d9b6f72a43915c2d8d9e67b7906c1afb91361363c0df0ebd6b71edb6"
+        },
+        {
+          "instance_id": "pydata__xarray-4493",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pydata__xarray-4493.traj",
+          "file": "pydata__xarray-4493.traj",
+          "bytes": 708023,
+          "sha256": "41003069f7742fa6859e0c1d0e41241cdc68e1e2d8e5cfd215cd01f4853c6978"
+        },
+        {
+          "instance_id": "pydata__xarray-5131",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pydata__xarray-5131.traj",
+          "file": "pydata__xarray-5131.traj",
+          "bytes": 92551,
+          "sha256": "7c15aad78bac6e4c1d5e1ac73f2c899f04d2d65313c0357bf3fcb31f2b9c36d5"
+        },
+        {
+          "instance_id": "pylint-dev__pylint-5859",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pylint-dev__pylint-5859.traj",
+          "file": "pylint-dev__pylint-5859.traj",
+          "bytes": 221846,
+          "sha256": "46bcbb56fed264b0f83ea54a87629945e836b5a3237b6dc3dbd2d5e73693374b"
+        },
+        {
+          "instance_id": "pylint-dev__pylint-6506",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pylint-dev__pylint-6506.traj",
+          "file": "pylint-dev__pylint-6506.traj",
+          "bytes": 72637,
+          "sha256": "07ac78cbcd9de12b1948ef2ec8df611fcbfc46cd61fadc1b15325c806779c82f"
+        },
+        {
+          "instance_id": "pylint-dev__pylint-7993",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pylint-dev__pylint-7993.traj",
+          "file": "pylint-dev__pylint-7993.traj",
+          "bytes": 90449,
+          "sha256": "eb1ca971adacb93532af09995da6d11354c18823dc19c44254f4461aefb188ed"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-11143",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-11143.traj",
+          "file": "pytest-dev__pytest-11143.traj",
+          "bytes": 106393,
+          "sha256": "a93351958254cb7b695d7db697c2bbb526f2878998f3930673e954470d04d35d"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-5221",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-5221.traj",
+          "file": "pytest-dev__pytest-5221.traj",
+          "bytes": 637166,
+          "sha256": "5ad70ac844f93c379bc83384e35d2121b8ac703af0ec9d012d1c905fdd3ea447"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-5495",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-5495.traj",
+          "file": "pytest-dev__pytest-5495.traj",
+          "bytes": 327916,
+          "sha256": "1a4f929f2524b01a9aca0ba12eccb97ff93a97200f9c43c31e3a230a84c411e6"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-6116",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-6116.traj",
+          "file": "pytest-dev__pytest-6116.traj",
+          "bytes": 186720,
+          "sha256": "54d6ac72fb0b5fd7b5480ba148074a415701d5f5cbe4759f3b7383d616163fe2"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-7220",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-7220.traj",
+          "file": "pytest-dev__pytest-7220.traj",
+          "bytes": 357431,
+          "sha256": "dbbe3d0117ba194b0fad957c34a461d1503a721c7b66f2030774883de9b97d8b"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-7373",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-7373.traj",
+          "file": "pytest-dev__pytest-7373.traj",
+          "bytes": 138103,
+          "sha256": "060ad1ca95d16e93afad8a52d43e1d1214a9b64f66812e6c8375ec099cc2d1e9"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-7432",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-7432.traj",
+          "file": "pytest-dev__pytest-7432.traj",
+          "bytes": 149162,
+          "sha256": "7e4c3761829fa1ce9f58660c49d79b11a2186a310a44423beb04dbb5a33fc427"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-9359",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/pytest-dev__pytest-9359.traj",
+          "file": "pytest-dev__pytest-9359.traj",
+          "bytes": 506837,
+          "sha256": "693c6928c26eeb1f519b4e6af34a6b8801b5774e4b60287e5a68a546f62b65a1"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-10297",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-10297.traj",
+          "file": "scikit-learn__scikit-learn-10297.traj",
+          "bytes": 246114,
+          "sha256": "57abc588483f40343ba1d9987f6a688251c6d0629ebc49bec2ea0842eb8f772e"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-10949",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-10949.traj",
+          "file": "scikit-learn__scikit-learn-10949.traj",
+          "bytes": 437299,
+          "sha256": "0bcc8cdee5e83cd5ac46a782165d9176bcccd4f2001ca7fe0be50bd635ab3ad0"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-11040",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-11040.traj",
+          "file": "scikit-learn__scikit-learn-11040.traj",
+          "bytes": 312671,
+          "sha256": "9390a6b3ea0b31773e13a2ffe86611715454a0fc21e8e3b82d39a867469bd2a1"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-11281",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-11281.traj",
+          "file": "scikit-learn__scikit-learn-11281.traj",
+          "bytes": 726999,
+          "sha256": "3b7a7b221e35cbbf2652ed5d42733a5d0d25255d2f0ea21d6f23c0e527be177a"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-12471",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-12471.traj",
+          "file": "scikit-learn__scikit-learn-12471.traj",
+          "bytes": 259174,
+          "sha256": "8306dd3c13fbdb653d8a486c1f2cc60533b72ea0a2fefda28f999bd36065f737"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-13241",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-13241.traj",
+          "file": "scikit-learn__scikit-learn-13241.traj",
+          "bytes": 260651,
+          "sha256": "c6f4040f9733d5e419723fcc2cf8e2bf30b91159ed35e6224e8a84e895a4cb10"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-14087",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-14087.traj",
+          "file": "scikit-learn__scikit-learn-14087.traj",
+          "bytes": 156400,
+          "sha256": "f1c44c0046565b20c6ad3d6133b9ecf24ef2e67060db812e1011dafc9d265734"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-14894",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-14894.traj",
+          "file": "scikit-learn__scikit-learn-14894.traj",
+          "bytes": 147577,
+          "sha256": "9f30eeb252defa5bd7ecd35a1705837811bb1b830517a60bf9d1be727117bbb5"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-15512",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-15512.traj",
+          "file": "scikit-learn__scikit-learn-15512.traj",
+          "bytes": 139291,
+          "sha256": "fe1684a9e49b52aefc2da96459b756120875cbe0b7294f252d1fa0c8abe40906"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-25500",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/scikit-learn__scikit-learn-25500.traj",
+          "file": "scikit-learn__scikit-learn-25500.traj",
+          "bytes": 108495,
+          "sha256": "b6201980a80659b8879cb2d72044f0057a85d6b2d4a22599230d6e41aba99338"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-10325",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-10325.traj",
+          "file": "sphinx-doc__sphinx-10325.traj",
+          "bytes": 214459,
+          "sha256": "e9e2738e97046ef9bd11b8301adcab6dbd952099d7f303b3affc18cc0ef40163"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8273",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-8273.traj",
+          "file": "sphinx-doc__sphinx-8273.traj",
+          "bytes": 1052707,
+          "sha256": "09b50de2d06eaaa076f177669fc4c078d87d442d14fcd97ddd680faab7cc8cb6"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8282",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-8282.traj",
+          "file": "sphinx-doc__sphinx-8282.traj",
+          "bytes": 590124,
+          "sha256": "befa1b2cf2d2308178bf85ba53e2950b583528b49f88ee3449aebcd74c075015"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8506",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-8506.traj",
+          "file": "sphinx-doc__sphinx-8506.traj",
+          "bytes": 930635,
+          "sha256": "e23eaf68bc3ece39cb8a0e4810358556f89c41505d5ea3529163f1661c8398a8"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8595",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-8595.traj",
+          "file": "sphinx-doc__sphinx-8595.traj",
+          "bytes": 903044,
+          "sha256": "78ad2d76c18cba8d69932252fc85fa22b6a897458eca6a556e3e5be2627920ed"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8721",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sphinx-doc__sphinx-8721.traj",
+          "file": "sphinx-doc__sphinx-8721.traj",
+          "bytes": 114230,
+          "sha256": "4bd0eb5ad112fb0122d5d83537b73a075a62da1ca68a8a9d91bd9dec9d9ea558"
+        },
+        {
+          "instance_id": "sympy__sympy-11400",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-11400.traj",
+          "file": "sympy__sympy-11400.traj",
+          "bytes": 202950,
+          "sha256": "2f45526e93841d45d962eda890c29da65b8fa2dfb709ece8fe9e8a1db4f81791"
+        },
+        {
+          "instance_id": "sympy__sympy-11897",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-11897.traj",
+          "file": "sympy__sympy-11897.traj",
+          "bytes": 143293,
+          "sha256": "991b09f6e3521fc05118411de973614e03c286f15a10191a01eece41e5b7bb3d"
+        },
+        {
+          "instance_id": "sympy__sympy-12419",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-12419.traj",
+          "file": "sympy__sympy-12419.traj",
+          "bytes": 526206,
+          "sha256": "9059064790ebd1406b6ee41d88fb4542330a52ab400a399cde05b835292bfdb2"
+        },
+        {
+          "instance_id": "sympy__sympy-12481",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-12481.traj",
+          "file": "sympy__sympy-12481.traj",
+          "bytes": 293002,
+          "sha256": "cfdd28b9bc9578c4703da6d3fba6719a8e8613224f60bf96e34ddbe31d053ad1"
+        },
+        {
+          "instance_id": "sympy__sympy-13146",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13146.traj",
+          "file": "sympy__sympy-13146.traj",
+          "bytes": 71213,
+          "sha256": "27752a7a693386cf7ad0e82db410d3c8fb508d39a481d58e7bdad6b476141f1f"
+        },
+        {
+          "instance_id": "sympy__sympy-13471",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13471.traj",
+          "file": "sympy__sympy-13471.traj",
+          "bytes": 110954,
+          "sha256": "4e1574f44b9c892d3f3200cc61ea6596f1e8bc3a36d45d50b99368798f72d592"
+        },
+        {
+          "instance_id": "sympy__sympy-13480",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13480.traj",
+          "file": "sympy__sympy-13480.traj",
+          "bytes": 73026,
+          "sha256": "700b6ba71bc8a7ddb1831d8a19b96c79c1f05997427de45bb2e22d39ff2ab268"
+        },
+        {
+          "instance_id": "sympy__sympy-13773",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13773.traj",
+          "file": "sympy__sympy-13773.traj",
+          "bytes": 242951,
+          "sha256": "3d6c5a7ebbe0cd1481d8eb9a0e466abb1b8090c163bafaadd6bb74fe3986a988"
+        },
+        {
+          "instance_id": "sympy__sympy-13895",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13895.traj",
+          "file": "sympy__sympy-13895.traj",
+          "bytes": 533348,
+          "sha256": "16a8068dbe3007c4bd164285823770b3943dc84370904e7fc543a82d798e2d24"
+        },
+        {
+          "instance_id": "sympy__sympy-13915",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13915.traj",
+          "file": "sympy__sympy-13915.traj",
+          "bytes": 239910,
+          "sha256": "8609a13de943507347ecd200e199c3a80ac8f47e7ce261a09936b2a200ae8c30"
+        },
+        {
+          "instance_id": "sympy__sympy-13971",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-13971.traj",
+          "file": "sympy__sympy-13971.traj",
+          "bytes": 317199,
+          "sha256": "1b2a7a5038e7807fec36375db72146ebb4f6ef445f68753f335183787085db6a"
+        },
+        {
+          "instance_id": "sympy__sympy-14024",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-14024.traj",
+          "file": "sympy__sympy-14024.traj",
+          "bytes": 457572,
+          "sha256": "28b5aa5dc6ab99728a0dffd5afe1b2b3effd156b155612bc68ce80f659c925ce"
+        },
+        {
+          "instance_id": "sympy__sympy-15345",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-15345.traj",
+          "file": "sympy__sympy-15345.traj",
+          "bytes": 213727,
+          "sha256": "36126525f116f5f6119e7c5a08984f6744c867e3988d440caf0935a447b03293"
+        },
+        {
+          "instance_id": "sympy__sympy-15346",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-15346.traj",
+          "file": "sympy__sympy-15346.traj",
+          "bytes": 565985,
+          "sha256": "6cb123058dd9aa56cbcf9ca20ed5081a32c89e57858c24c889c03b27256189a3"
+        },
+        {
+          "instance_id": "sympy__sympy-16988",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-16988.traj",
+          "file": "sympy__sympy-16988.traj",
+          "bytes": 651899,
+          "sha256": "af49fa1f7768168bbafd70b444571e677a7c6d4b47c1fab71b012e6ab92fe2ce"
+        },
+        {
+          "instance_id": "sympy__sympy-17139",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-17139.traj",
+          "file": "sympy__sympy-17139.traj",
+          "bytes": 82907,
+          "sha256": "a8a009acb1a4358332480402a1a4c2b411b5ec8c1e5d1d63fd0ce3137558388c"
+        },
+        {
+          "instance_id": "sympy__sympy-17630",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-17630.traj",
+          "file": "sympy__sympy-17630.traj",
+          "bytes": 471018,
+          "sha256": "183ff849475d056eb45914ca520418bbd8060a1468e78962186943d63383efa5"
+        },
+        {
+          "instance_id": "sympy__sympy-17655",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-17655.traj",
+          "file": "sympy__sympy-17655.traj",
+          "bytes": 110881,
+          "sha256": "7d599a1be2bbb4c5433fb999e107a47f96826d168f2d79ed0d54183d1df54938"
+        },
+        {
+          "instance_id": "sympy__sympy-18087",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-18087.traj",
+          "file": "sympy__sympy-18087.traj",
+          "bytes": 576773,
+          "sha256": "4bdd0863681f75f019b25a986804ce9dc72e6a4dac4dbc5fc3525a0e3df1686c"
+        },
+        {
+          "instance_id": "sympy__sympy-18199",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-18199.traj",
+          "file": "sympy__sympy-18199.traj",
+          "bytes": 111883,
+          "sha256": "9123d210ab2e18f46b11e8103264a67f4d22b03cb8a7591ba1bcf7c78416d340"
+        },
+        {
+          "instance_id": "sympy__sympy-18532",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-18532.traj",
+          "file": "sympy__sympy-18532.traj",
+          "bytes": 98871,
+          "sha256": "d39593cb946b4b99a2e61169611ce3b523c5c09a296e11f2b0b1acca1d8a4d30"
+        },
+        {
+          "instance_id": "sympy__sympy-18698",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-18698.traj",
+          "file": "sympy__sympy-18698.traj",
+          "bytes": 487422,
+          "sha256": "ef428c9fa3c3fcc94a443951b108669dbe435d8a67a6853ad42746ac2d8b3945"
+        },
+        {
+          "instance_id": "sympy__sympy-18835",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-18835.traj",
+          "file": "sympy__sympy-18835.traj",
+          "bytes": 169619,
+          "sha256": "6eed15750092cc5c2be988cca1eb180a14b70648b71ad001449fde4b41e43e36"
+        },
+        {
+          "instance_id": "sympy__sympy-19007",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-19007.traj",
+          "file": "sympy__sympy-19007.traj",
+          "bytes": 139147,
+          "sha256": "dcbedec2f1d28ce7ca1fff0e4e07d38cd2daa071e22fd051919d64f605467809"
+        },
+        {
+          "instance_id": "sympy__sympy-19254",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-19254.traj",
+          "file": "sympy__sympy-19254.traj",
+          "bytes": 187464,
+          "sha256": "3862746acf945d1e2e8df58a20418009280f5bddd41f6466e8840df8a0219741"
+        },
+        {
+          "instance_id": "sympy__sympy-20049",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-20049.traj",
+          "file": "sympy__sympy-20049.traj",
+          "bytes": 183945,
+          "sha256": "7da6365397c8dc2208ced908921b7600b36e81ac52ba41c8d021f83bebcdeb16"
+        },
+        {
+          "instance_id": "sympy__sympy-20154",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-20154.traj",
+          "file": "sympy__sympy-20154.traj",
+          "bytes": 117346,
+          "sha256": "c6035a253e0c87cdd4e49fc8bfc7910c437c855343337c871506fb816c164a36"
+        },
+        {
+          "instance_id": "sympy__sympy-20322",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-20322.traj",
+          "file": "sympy__sympy-20322.traj",
+          "bytes": 603005,
+          "sha256": "041bae5e1964f12f73b2ca7dec14df7237fc20388f6685fa7eed1429ca1882b9"
+        },
+        {
+          "instance_id": "sympy__sympy-20442",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-20442.traj",
+          "file": "sympy__sympy-20442.traj",
+          "bytes": 152662,
+          "sha256": "f95007018397c8fbadd0464a3328ff159c874ba8961ef0b3135b37f6d7b510b0"
+        },
+        {
+          "instance_id": "sympy__sympy-20639",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-20639.traj",
+          "file": "sympy__sympy-20639.traj",
+          "bytes": 588362,
+          "sha256": "27fde880305fa3453707fdc75fb602ae53f03c1c895075a73ea7afcf1035117f"
+        },
+        {
+          "instance_id": "sympy__sympy-21055",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-21055.traj",
+          "file": "sympy__sympy-21055.traj",
+          "bytes": 111457,
+          "sha256": "d8891ec8cb94f478f0f5214fe670b22dfda935adbe5e95a7a508ccf2dbeb461b"
+        },
+        {
+          "instance_id": "sympy__sympy-22714",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-22714.traj",
+          "file": "sympy__sympy-22714.traj",
+          "bytes": 323837,
+          "sha256": "f7903e4beb8175728d10ccd30718929a7f524e02ef93e56f2841639055238c45"
+        },
+        {
+          "instance_id": "sympy__sympy-23191",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-23191.traj",
+          "file": "sympy__sympy-23191.traj",
+          "bytes": 584414,
+          "sha256": "b385f9d03b901faaf4fbab59232dbcaf19afc3db2dedbb9c6d4340ca44bcd3ff"
+        },
+        {
+          "instance_id": "sympy__sympy-23262",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-23262.traj",
+          "file": "sympy__sympy-23262.traj",
+          "bytes": 114698,
+          "sha256": "abff447f0a6622ca76580fec71738bd33a1691860cc1c1558a23445334222298"
+        },
+        {
+          "instance_id": "sympy__sympy-24066",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-24066.traj",
+          "file": "sympy__sympy-24066.traj",
+          "bytes": 116257,
+          "sha256": "77b683b14717a902b31f9b9d68ccb18fe50665a82d509f4418dbaca5bab22e4d"
+        },
+        {
+          "instance_id": "sympy__sympy-24102",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-24102.traj",
+          "file": "sympy__sympy-24102.traj",
+          "bytes": 233192,
+          "sha256": "016eeebcd2d16d90a2ae6bbe3b0e9c76f062f8cb92607b96fcf630289daf088c"
+        },
+        {
+          "instance_id": "sympy__sympy-24152",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-24152.traj",
+          "file": "sympy__sympy-24152.traj",
+          "bytes": 412380,
+          "sha256": "e598028029bfbdc02751e9341c2f23118cbaba9d1d452a42597f1e0c6043e922"
+        },
+        {
+          "instance_id": "sympy__sympy-24213",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-24213.traj",
+          "file": "sympy__sympy-24213.traj",
+          "bytes": 140426,
+          "sha256": "efe199fdc315049fd6d24971c316bdcf97d1cb438526b9c5b5a9cd31d13d663a"
+        },
+        {
+          "instance_id": "sympy__sympy-24909",
+          "key": "lite/20240620_sweagent_claude3.5sonnet/trajs/sympy__sympy-24909.traj",
+          "file": "sympy__sympy-24909.traj",
+          "bytes": 114323,
+          "sha256": "8fa746d619e128f33eabdbb81b224a764ea85ef7b359c366086f24777837babb"
+        }
+      ],
+      "failed": []
+    },
+    "openhands": {
+      "prefix": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/",
+      "requested": 100,
+      "sampled": [
+        "astropy__astropy-14182",
+        "astropy__astropy-14365",
+        "django__django-10914",
+        "django__django-11019",
+        "django__django-11099",
+        "django__django-11422",
+        "django__django-11797",
+        "django__django-11815",
+        "django__django-11848",
+        "django__django-11964",
+        "django__django-12184",
+        "django__django-12286",
+        "django__django-12470",
+        "django__django-13158",
+        "django__django-13265",
+        "django__django-13590",
+        "django__django-13710",
+        "django__django-13757",
+        "django__django-13768",
+        "django__django-14382",
+        "django__django-14608",
+        "django__django-14672",
+        "django__django-14855",
+        "django__django-15061",
+        "django__django-15252",
+        "django__django-15400",
+        "django__django-15695",
+        "django__django-15738",
+        "django__django-15781",
+        "django__django-15790",
+        "django__django-15819",
+        "django__django-15851",
+        "django__django-15996",
+        "django__django-16041",
+        "django__django-16046",
+        "django__django-16255",
+        "django__django-16408",
+        "django__django-16595",
+        "django__django-16910",
+        "matplotlib__matplotlib-18869",
+        "matplotlib__matplotlib-22711",
+        "matplotlib__matplotlib-22835",
+        "matplotlib__matplotlib-23563",
+        "matplotlib__matplotlib-24149",
+        "matplotlib__matplotlib-24265",
+        "matplotlib__matplotlib-25433",
+        "matplotlib__matplotlib-26020",
+        "mwaskom__seaborn-3190",
+        "pallets__flask-4045",
+        "psf__requests-1963",
+        "psf__requests-863",
+        "pydata__xarray-3364",
+        "pydata__xarray-4248",
+        "pylint-dev__pylint-7228",
+        "pylint-dev__pylint-7993",
+        "pytest-dev__pytest-5227",
+        "pytest-dev__pytest-5413",
+        "pytest-dev__pytest-7168",
+        "pytest-dev__pytest-7432",
+        "pytest-dev__pytest-8365",
+        "pytest-dev__pytest-9359",
+        "scikit-learn__scikit-learn-10297",
+        "scikit-learn__scikit-learn-11281",
+        "scikit-learn__scikit-learn-13241",
+        "scikit-learn__scikit-learn-13584",
+        "scikit-learn__scikit-learn-14092",
+        "scikit-learn__scikit-learn-15535",
+        "scikit-learn__scikit-learn-25570",
+        "scikit-learn__scikit-learn-25638",
+        "sphinx-doc__sphinx-10325",
+        "sphinx-doc__sphinx-8273",
+        "sphinx-doc__sphinx-8474",
+        "sphinx-doc__sphinx-8627",
+        "sphinx-doc__sphinx-8713",
+        "sympy__sympy-11400",
+        "sympy__sympy-11897",
+        "sympy__sympy-13031",
+        "sympy__sympy-13177",
+        "sympy__sympy-13647",
+        "sympy__sympy-13895",
+        "sympy__sympy-13971",
+        "sympy__sympy-14308",
+        "sympy__sympy-14317",
+        "sympy__sympy-14817",
+        "sympy__sympy-15011",
+        "sympy__sympy-15308",
+        "sympy__sympy-16106",
+        "sympy__sympy-17630",
+        "sympy__sympy-17655",
+        "sympy__sympy-18189",
+        "sympy__sympy-18199",
+        "sympy__sympy-18621",
+        "sympy__sympy-18835",
+        "sympy__sympy-19254",
+        "sympy__sympy-20639",
+        "sympy__sympy-21612",
+        "sympy__sympy-21847",
+        "sympy__sympy-22840",
+        "sympy__sympy-23117",
+        "sympy__sympy-24152"
+      ],
+      "files": [
+        {
+          "instance_id": "astropy__astropy-14182",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/astropy__astropy-14182.json",
+          "file": "astropy__astropy-14182.json",
+          "bytes": 76416,
+          "sha256": "2b93ddb69c51412d51638439394b046fc18d72ba0df81ea567d574e705555af7"
+        },
+        {
+          "instance_id": "astropy__astropy-14365",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/astropy__astropy-14365.json",
+          "file": "astropy__astropy-14365.json",
+          "bytes": 52891,
+          "sha256": "b16c7001f4bf5a32887ade93f090adec24442eb615c8c819a90083e01e823a15"
+        },
+        {
+          "instance_id": "django__django-10914",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-10914.json",
+          "file": "django__django-10914.json",
+          "bytes": 77202,
+          "sha256": "0b1c48d0274408e3769f5cbca084d8fc42cf45878732e4110bed2f94b9bd784f"
+        },
+        {
+          "instance_id": "django__django-11019",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11019.json",
+          "file": "django__django-11019.json",
+          "bytes": 93421,
+          "sha256": "ab808697a681104a2214eb038a0c9a1f90d996f8e3b1cece7516cf5be90aedb0"
+        },
+        {
+          "instance_id": "django__django-11099",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11099.json",
+          "file": "django__django-11099.json",
+          "bytes": 46813,
+          "sha256": "393ddca9ad688d292d3a7c7e3c1612e684f61822ff0a70e84dde3a3fc94acaea"
+        },
+        {
+          "instance_id": "django__django-11422",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11422.json",
+          "file": "django__django-11422.json",
+          "bytes": 58941,
+          "sha256": "4a0104c5660dc6c6e9fc8d1a45b827b388b85223e7a52f76ae44b4fd203b11e7"
+        },
+        {
+          "instance_id": "django__django-11797",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11797.json",
+          "file": "django__django-11797.json",
+          "bytes": 111150,
+          "sha256": "b283d600f85bc39ff19de11efb569cd7240b70b3ef26c8830e290b8a04e6f157"
+        },
+        {
+          "instance_id": "django__django-11815",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11815.json",
+          "file": "django__django-11815.json",
+          "bytes": 122478,
+          "sha256": "7e437ecb033cc35beaf8825f0ed0798beda8e0f2086993c3a7ed42daa5c6f278"
+        },
+        {
+          "instance_id": "django__django-11848",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11848.json",
+          "file": "django__django-11848.json",
+          "bytes": 90456,
+          "sha256": "7c53da4877a9869418aaa20d30b2ecaa9c14f82fa2476b95ac1d1e8c840f278f"
+        },
+        {
+          "instance_id": "django__django-11964",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-11964.json",
+          "file": "django__django-11964.json",
+          "bytes": 156371,
+          "sha256": "6c96edebda227e734a4618241e1ef147ec6a4a1e325589a440f231199c08eddd"
+        },
+        {
+          "instance_id": "django__django-12184",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-12184.json",
+          "file": "django__django-12184.json",
+          "bytes": 64970,
+          "sha256": "7a2c7f07db348e07a4beb80e805ced058d65f77f44d166c758a8cd5e846c6de0"
+        },
+        {
+          "instance_id": "django__django-12286",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-12286.json",
+          "file": "django__django-12286.json",
+          "bytes": 87335,
+          "sha256": "241142ab9a3ad242d3016e1b227cc89c1d52fab83daf3260ef7bd8f0115529cf"
+        },
+        {
+          "instance_id": "django__django-12470",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-12470.json",
+          "file": "django__django-12470.json",
+          "bytes": 133966,
+          "sha256": "6b4ac02ae83c94fed28b9e80ed686751e0de8d21a6263d9c5a45c4ded4cebbce"
+        },
+        {
+          "instance_id": "django__django-13158",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13158.json",
+          "file": "django__django-13158.json",
+          "bytes": 111653,
+          "sha256": "c67d86c7c4264a02a82e5c8f35681be8bd9bc05b5c395537bc6d3ab5fcadb78d"
+        },
+        {
+          "instance_id": "django__django-13265",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13265.json",
+          "file": "django__django-13265.json",
+          "bytes": 113628,
+          "sha256": "62957bf5a68b3ac31ab424bc5cb75968849fdb1783efc3e052fcd7cb73bb939f"
+        },
+        {
+          "instance_id": "django__django-13590",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13590.json",
+          "file": "django__django-13590.json",
+          "bytes": 55377,
+          "sha256": "8a311ee5725ad8b169447b0ad88f2394a4763ca574645dee700605cfb8cdc313"
+        },
+        {
+          "instance_id": "django__django-13710",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13710.json",
+          "file": "django__django-13710.json",
+          "bytes": 131882,
+          "sha256": "f077ede54a3047dfd49ec1cb21395eb8e6975e07b70eab6e017904718d886d00"
+        },
+        {
+          "instance_id": "django__django-13757",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13757.json",
+          "file": "django__django-13757.json",
+          "bytes": 78177,
+          "sha256": "775a3011c35d70884b6aa228c9cebeec3ea829c3eb961245878615363502963e"
+        },
+        {
+          "instance_id": "django__django-13768",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-13768.json",
+          "file": "django__django-13768.json",
+          "bytes": 74340,
+          "sha256": "8fd4a6ce760f8ccf6ed849016071f85deeb88e81222b83be542106d3b4c1e418"
+        },
+        {
+          "instance_id": "django__django-14382",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-14382.json",
+          "file": "django__django-14382.json",
+          "bytes": 38140,
+          "sha256": "ec971982458968a95e4f3db5e09d48dfce1a6a778ae5db98d03ea7f8fd5d0376"
+        },
+        {
+          "instance_id": "django__django-14608",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-14608.json",
+          "file": "django__django-14608.json",
+          "bytes": 94425,
+          "sha256": "2e9b985163f95ceb32960a4ac3f3bfd26fb1c0e8076d6e24e315155e8a1ddfcf"
+        },
+        {
+          "instance_id": "django__django-14672",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-14672.json",
+          "file": "django__django-14672.json",
+          "bytes": 113113,
+          "sha256": "37428a4456a7cae885cf1141a1403fb288f9326c9c0aec1ae96bb80245704281"
+        },
+        {
+          "instance_id": "django__django-14855",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-14855.json",
+          "file": "django__django-14855.json",
+          "bytes": 192172,
+          "sha256": "5433fcf5143ad391ae8dcc9a3f876461e6c1f6365873d23350cd0765abe01c8c"
+        },
+        {
+          "instance_id": "django__django-15061",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15061.json",
+          "file": "django__django-15061.json",
+          "bytes": 89735,
+          "sha256": "0e01ac6a2539d6b0b2286d29c2957b70f0ee0946bcb40444d0fc1757126de753"
+        },
+        {
+          "instance_id": "django__django-15252",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15252.json",
+          "file": "django__django-15252.json",
+          "bytes": 70577,
+          "sha256": "dbd7c1f9a8147204b5ee98e3d3e2801c74f678b0f820cd6396197d4ec6e943f0"
+        },
+        {
+          "instance_id": "django__django-15400",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15400.json",
+          "file": "django__django-15400.json",
+          "bytes": 35320,
+          "sha256": "d2ce60c97ac50fbfec049f7a626bdb853ec1fd1c7967cb08323f0f9e67799e7f"
+        },
+        {
+          "instance_id": "django__django-15695",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15695.json",
+          "file": "django__django-15695.json",
+          "bytes": 315874,
+          "sha256": "51767024cd0a68754b7cd20f7d6e68a5a42516298b897a57b75a9c8a40a23001"
+        },
+        {
+          "instance_id": "django__django-15738",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15738.json",
+          "file": "django__django-15738.json",
+          "bytes": 40462,
+          "sha256": "19fd82640309fde78304ab62a44ed8fe48d0fe83f85c750b171af421950f2665"
+        },
+        {
+          "instance_id": "django__django-15781",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15781.json",
+          "file": "django__django-15781.json",
+          "bytes": 72121,
+          "sha256": "e899005fc8285a71ef11c9559486045c14747ad61b10f6e1a929068af195e907"
+        },
+        {
+          "instance_id": "django__django-15790",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15790.json",
+          "file": "django__django-15790.json",
+          "bytes": 94672,
+          "sha256": "ee912ca89f435df0c9f688b76c29441154c2bc4d5b3b5147fa6f3cc2709aca56"
+        },
+        {
+          "instance_id": "django__django-15819",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15819.json",
+          "file": "django__django-15819.json",
+          "bytes": 279603,
+          "sha256": "4231ad1d0fee5b69ba78cbc818b9b0a804a7ac4b08a72af8168c559ef28829c2"
+        },
+        {
+          "instance_id": "django__django-15851",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15851.json",
+          "file": "django__django-15851.json",
+          "bytes": 65252,
+          "sha256": "7c140a4c733471ccd22d041c72a9494fea155406a47adb97c191fa15862572c1"
+        },
+        {
+          "instance_id": "django__django-15996",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-15996.json",
+          "file": "django__django-15996.json",
+          "bytes": 92964,
+          "sha256": "6f071b3907dab56e3e0b11a3c47b884318b8246e244071d877e8507f4fdb792a"
+        },
+        {
+          "instance_id": "django__django-16041",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16041.json",
+          "file": "django__django-16041.json",
+          "bytes": 53808,
+          "sha256": "80f5c0ec8fed3d326adf8ffeb269e00747b545c3c20f81ee71a6d690481461de"
+        },
+        {
+          "instance_id": "django__django-16046",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16046.json",
+          "file": "django__django-16046.json",
+          "bytes": 31905,
+          "sha256": "79eea51399373e700600528fd70a176fc635d2767c0765fa6aa0e8dfae50736c"
+        },
+        {
+          "instance_id": "django__django-16255",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16255.json",
+          "file": "django__django-16255.json",
+          "bytes": 25824,
+          "sha256": "acb6a21cd9f0e21de7475bd6e57a1a02afddc59628d0f82b2929099922f2de4e"
+        },
+        {
+          "instance_id": "django__django-16408",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16408.json",
+          "file": "django__django-16408.json",
+          "bytes": 539054,
+          "sha256": "8c9c2d7f7560690c32f1a62dd6653605538735426401058265c3fe154166ef04"
+        },
+        {
+          "instance_id": "django__django-16595",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16595.json",
+          "file": "django__django-16595.json",
+          "bytes": 53833,
+          "sha256": "6a68716d59655cc7357503f4e2336c78e38d282513845b570e07f5367cf02072"
+        },
+        {
+          "instance_id": "django__django-16910",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/django__django-16910.json",
+          "file": "django__django-16910.json",
+          "bytes": 318466,
+          "sha256": "078edc9f20b2eb4b1b077f6ec94928a6fc3318e345c0927e8f204f8bc7e3bfea"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-18869",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-18869.json",
+          "file": "matplotlib__matplotlib-18869.json",
+          "bytes": 68065,
+          "sha256": "138ee0799c957d9e1bb4550a798dedb3062594e4d924950c190c175a87ba6695"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-22711",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-22711.json",
+          "file": "matplotlib__matplotlib-22711.json",
+          "bytes": 50489,
+          "sha256": "9a2dcfefcd9c42fa4172b8e48097d8d9da6899c5b3a53a8350cff44f6f1c72db"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-22835",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-22835.json",
+          "file": "matplotlib__matplotlib-22835.json",
+          "bytes": 66359,
+          "sha256": "7042cb12e7b728ddd333fe08628e056534f89d1dae557e4dd5424d242f68aa75"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-23563",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-23563.json",
+          "file": "matplotlib__matplotlib-23563.json",
+          "bytes": 80458,
+          "sha256": "d54f8b5c832132797c773388d3a76339ad43124665d398403ddffeeff017d5e6"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-24149",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-24149.json",
+          "file": "matplotlib__matplotlib-24149.json",
+          "bytes": 55925,
+          "sha256": "5586da114a16fa1b20eec9f44a9fed25333812968389a26ab1d8b68bec2bfae9"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-24265",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-24265.json",
+          "file": "matplotlib__matplotlib-24265.json",
+          "bytes": 40205,
+          "sha256": "968d562bfe091302822d07f189554062e461dad2d01c2db81d39dfbab983820a"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-25433",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-25433.json",
+          "file": "matplotlib__matplotlib-25433.json",
+          "bytes": 73691,
+          "sha256": "563cba45d19cbb8ba2977a22b88539d4062a20c0bf27b9210d46390a55711b33"
+        },
+        {
+          "instance_id": "matplotlib__matplotlib-26020",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/matplotlib__matplotlib-26020.json",
+          "file": "matplotlib__matplotlib-26020.json",
+          "bytes": 69937,
+          "sha256": "2b476da71ac201934aea8b2c67cc68b154b7d08727c0a3b0e5592f9a0a93c6c2"
+        },
+        {
+          "instance_id": "mwaskom__seaborn-3190",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/mwaskom__seaborn-3190.json",
+          "file": "mwaskom__seaborn-3190.json",
+          "bytes": 103423,
+          "sha256": "dcab0a840e3234cc568da5c61d1bc23bbd0e617c48adfcbe7471a9298ba5a7c2"
+        },
+        {
+          "instance_id": "pallets__flask-4045",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pallets__flask-4045.json",
+          "file": "pallets__flask-4045.json",
+          "bytes": 50926,
+          "sha256": "8aabac9771dd632c67e8adda6051fb2f37524bb931d37ae61cb72979518b6004"
+        },
+        {
+          "instance_id": "psf__requests-1963",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/psf__requests-1963.json",
+          "file": "psf__requests-1963.json",
+          "bytes": 51111,
+          "sha256": "9776862a247253f7055dc8e3ee43afff183550d6b4708673cdcc63fa7e6bc649"
+        },
+        {
+          "instance_id": "psf__requests-863",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/psf__requests-863.json",
+          "file": "psf__requests-863.json",
+          "bytes": 50411,
+          "sha256": "d71cdf94ae80c291c0051529554c91d4082af7ddff72bfce83907332c526f5b0"
+        },
+        {
+          "instance_id": "pydata__xarray-3364",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pydata__xarray-3364.json",
+          "file": "pydata__xarray-3364.json",
+          "bytes": 97333,
+          "sha256": "e261c120b6323464620b86ef64f320102cd1859673419d135989902880bb4928"
+        },
+        {
+          "instance_id": "pydata__xarray-4248",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pydata__xarray-4248.json",
+          "file": "pydata__xarray-4248.json",
+          "bytes": 58891,
+          "sha256": "2e3574205af9dda2bd34ca05ad646217fd87db312e3c191916b93e167379cfb7"
+        },
+        {
+          "instance_id": "pylint-dev__pylint-7228",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pylint-dev__pylint-7228.json",
+          "file": "pylint-dev__pylint-7228.json",
+          "bytes": 138385,
+          "sha256": "72250ef08da59aa40d384c54a1db452753a9bf3804621da46ac7c2dede726003"
+        },
+        {
+          "instance_id": "pylint-dev__pylint-7993",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pylint-dev__pylint-7993.json",
+          "file": "pylint-dev__pylint-7993.json",
+          "bytes": 81381,
+          "sha256": "f92cd4846103b18c2bbe953e33bea7edc58a8f3f19a44b923225b37e47baf7e3"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-5227",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-5227.json",
+          "file": "pytest-dev__pytest-5227.json",
+          "bytes": 51201,
+          "sha256": "a972bd37ffd66e09384bb5c7837d7241a84d5e524bd5a93ff865537e0f6d4846"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-5413",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-5413.json",
+          "file": "pytest-dev__pytest-5413.json",
+          "bytes": 109872,
+          "sha256": "6cb9e7938c81e3e7a417eabfaf714a32968b4e76673e46564d7283ed3189d119"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-7168",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-7168.json",
+          "file": "pytest-dev__pytest-7168.json",
+          "bytes": 127284,
+          "sha256": "681d33f4496a5604729a3b605e8b25217510b1850d15c70a838a6c0e356b2465"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-7432",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-7432.json",
+          "file": "pytest-dev__pytest-7432.json",
+          "bytes": 48708,
+          "sha256": "2f897130b27468b64506107fadc48b031e87a2572d41b0eb81892faa85f64e06"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-8365",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-8365.json",
+          "file": "pytest-dev__pytest-8365.json",
+          "bytes": 45554,
+          "sha256": "987821007c692107ba562c1607a68d0943de379f6cb399721579877d7ea9b4ca"
+        },
+        {
+          "instance_id": "pytest-dev__pytest-9359",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/pytest-dev__pytest-9359.json",
+          "file": "pytest-dev__pytest-9359.json",
+          "bytes": 72662,
+          "sha256": "46e3d26604abca6558c960237e59290d00b1c0170f6dc32be97ffabfea938821"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-10297",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-10297.json",
+          "file": "scikit-learn__scikit-learn-10297.json",
+          "bytes": 59231,
+          "sha256": "65cd9cc8b8e2a818b5db88450a5abf0d4974861c3688c83b4ceb0d3f7fd25090"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-11281",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-11281.json",
+          "file": "scikit-learn__scikit-learn-11281.json",
+          "bytes": 122298,
+          "sha256": "96f61035b3b0b16ddb5f7d16bc8768699ce58dda08bec4bfa3b685a38bf8596b"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-13241",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-13241.json",
+          "file": "scikit-learn__scikit-learn-13241.json",
+          "bytes": 43673,
+          "sha256": "5f07438f6f37a7ff6f35fbbe2027be39967d688c00cb5415fae07e5404cead00"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-13584",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-13584.json",
+          "file": "scikit-learn__scikit-learn-13584.json",
+          "bytes": 114597,
+          "sha256": "56282194f4e1406c737279b4c905333c9b2fa496ff1d1d7305d4d36aff36c330"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-14092",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-14092.json",
+          "file": "scikit-learn__scikit-learn-14092.json",
+          "bytes": 63992,
+          "sha256": "d93f76d132ff42c4ee1ffb5e35272085d2088c8b89f0428cbc567fb6f86b7f5f"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-15535",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-15535.json",
+          "file": "scikit-learn__scikit-learn-15535.json",
+          "bytes": 91742,
+          "sha256": "573502730069f2977b39542d3b225a2ab415ba55782662d898f833772ee1393a"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-25570",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-25570.json",
+          "file": "scikit-learn__scikit-learn-25570.json",
+          "bytes": 199227,
+          "sha256": "768cc8d201e2b0c63bbddb71c00122e39e3f0b32681acb3a1e2616244d00c301"
+        },
+        {
+          "instance_id": "scikit-learn__scikit-learn-25638",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/scikit-learn__scikit-learn-25638.json",
+          "file": "scikit-learn__scikit-learn-25638.json",
+          "bytes": 86505,
+          "sha256": "3bd62cc992fa39ee1d41015c46f6d1544b02874f60311db310440d8ff3e30ab2"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-10325",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sphinx-doc__sphinx-10325.json",
+          "file": "sphinx-doc__sphinx-10325.json",
+          "bytes": 96102,
+          "sha256": "aba98aa8769356b84adac0414885b33f64779d8e3b52a0902c0bbb8df89ccc8e"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8273",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sphinx-doc__sphinx-8273.json",
+          "file": "sphinx-doc__sphinx-8273.json",
+          "bytes": 123649,
+          "sha256": "88f57aee5ceb7f58cf038c3fa0c10d2d28c167474e24c1461e485e6a718bbd04"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8474",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sphinx-doc__sphinx-8474.json",
+          "file": "sphinx-doc__sphinx-8474.json",
+          "bytes": 251994,
+          "sha256": "5337ba9a3ecf89d8c77075398ced08e4953f640bd390415cfe72e2114272e71e"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8627",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sphinx-doc__sphinx-8627.json",
+          "file": "sphinx-doc__sphinx-8627.json",
+          "bytes": 216139,
+          "sha256": "13396d1430c56945c5fd1a5c94f01ebc94a88b12c43367ddf5f9aec535b3a272"
+        },
+        {
+          "instance_id": "sphinx-doc__sphinx-8713",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sphinx-doc__sphinx-8713.json",
+          "file": "sphinx-doc__sphinx-8713.json",
+          "bytes": 79126,
+          "sha256": "25d6643799a776b812ef9ad6d2fadc92022d0754aaf1d16595b84deefccde2e2"
+        },
+        {
+          "instance_id": "sympy__sympy-11400",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-11400.json",
+          "file": "sympy__sympy-11400.json",
+          "bytes": 124530,
+          "sha256": "f3774439d5e6eaf3cfa05567596cb1deec7d40f37ddacca81ec129ebe5c68fd7"
+        },
+        {
+          "instance_id": "sympy__sympy-11897",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-11897.json",
+          "file": "sympy__sympy-11897.json",
+          "bytes": 40982,
+          "sha256": "bedfc3ea940590cc5ad2465a3f55749e3f39d2c5cf71f2f339c8846f249ad0c1"
+        },
+        {
+          "instance_id": "sympy__sympy-13031",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-13031.json",
+          "file": "sympy__sympy-13031.json",
+          "bytes": 71523,
+          "sha256": "edf37518e3b08f03e5bb2a4f8ad06ae12c826bcd81b5dd4a3220852e14bc3d7d"
+        },
+        {
+          "instance_id": "sympy__sympy-13177",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-13177.json",
+          "file": "sympy__sympy-13177.json",
+          "bytes": 57655,
+          "sha256": "5a0db47302130bc084f35fe3746df93cd8e784d4a9e3bb8b0b5b50cd95755c74"
+        },
+        {
+          "instance_id": "sympy__sympy-13647",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-13647.json",
+          "file": "sympy__sympy-13647.json",
+          "bytes": 52419,
+          "sha256": "9c27ad090ac14ba01ae680484e3372c990a6827ca740add3eb490f12cc6008c0"
+        },
+        {
+          "instance_id": "sympy__sympy-13895",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-13895.json",
+          "file": "sympy__sympy-13895.json",
+          "bytes": 94398,
+          "sha256": "9ec8f47c34349e1c49132a80bf7974b016448879ae584498454ad070f55c88ae"
+        },
+        {
+          "instance_id": "sympy__sympy-13971",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-13971.json",
+          "file": "sympy__sympy-13971.json",
+          "bytes": 88073,
+          "sha256": "3a44b0b073c0ea8c423027754a0494ef2845047d96bab5fd71b8933c7f3857bb"
+        },
+        {
+          "instance_id": "sympy__sympy-14308",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-14308.json",
+          "file": "sympy__sympy-14308.json",
+          "bytes": 130607,
+          "sha256": "eaf5d7aa8d604e7d2498a89654a276d8e7cc4a07214e7fcc84bd134509245664"
+        },
+        {
+          "instance_id": "sympy__sympy-14317",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-14317.json",
+          "file": "sympy__sympy-14317.json",
+          "bytes": 108126,
+          "sha256": "9139a79d7de3e78f7318f3eccd59258bb431e6f8577f067c35939829b6e46ada"
+        },
+        {
+          "instance_id": "sympy__sympy-14817",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-14817.json",
+          "file": "sympy__sympy-14817.json",
+          "bytes": 78888,
+          "sha256": "4c0ec0f10922363ef3a891e4347a8e65098bca2132a7b193906282b517c262c0"
+        },
+        {
+          "instance_id": "sympy__sympy-15011",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-15011.json",
+          "file": "sympy__sympy-15011.json",
+          "bytes": 120525,
+          "sha256": "d66c2ea291e74e0a1567721b55508ef7119bdaebd499ecbb3fae970882647896"
+        },
+        {
+          "instance_id": "sympy__sympy-15308",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-15308.json",
+          "file": "sympy__sympy-15308.json",
+          "bytes": 133586,
+          "sha256": "e5fd9b5d4d86015303a645ae6787bb5c0036cf9310a66061b3fd2b1c06ac6ec6"
+        },
+        {
+          "instance_id": "sympy__sympy-16106",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-16106.json",
+          "file": "sympy__sympy-16106.json",
+          "bytes": 85576,
+          "sha256": "aba157696c4f48003a018f7ef308e3a81a52837eebd56e5c1d1bf479fa9fb434"
+        },
+        {
+          "instance_id": "sympy__sympy-17630",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-17630.json",
+          "file": "sympy__sympy-17630.json",
+          "bytes": 65780,
+          "sha256": "3764acdef534d30b4e6a8723a39c3f30dcbcdd84bf4279fbe679c34acc74cdb1"
+        },
+        {
+          "instance_id": "sympy__sympy-17655",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-17655.json",
+          "file": "sympy__sympy-17655.json",
+          "bytes": 96747,
+          "sha256": "530003f430bb821a78a399d50e6ad8d5b30bbd99650101bf31d7bbbaad71246b"
+        },
+        {
+          "instance_id": "sympy__sympy-18189",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-18189.json",
+          "file": "sympy__sympy-18189.json",
+          "bytes": 71976,
+          "sha256": "b752663a7c83ab21f5af9274c839a0bc18440a5806b3a4daaed76c48ce82301a"
+        },
+        {
+          "instance_id": "sympy__sympy-18199",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-18199.json",
+          "file": "sympy__sympy-18199.json",
+          "bytes": 93267,
+          "sha256": "58e7d8b75e6350f2b0e2ee3f6bd8e59085bc494b2a8504cd79433e4fe22b782c"
+        },
+        {
+          "instance_id": "sympy__sympy-18621",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-18621.json",
+          "file": "sympy__sympy-18621.json",
+          "bytes": 80686,
+          "sha256": "7efcf5e0890585dde3699db74e6835ac9c2e14e9fbdbe494019efd1b49fc5f8d"
+        },
+        {
+          "instance_id": "sympy__sympy-18835",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-18835.json",
+          "file": "sympy__sympy-18835.json",
+          "bytes": 50180,
+          "sha256": "c654bf60e7b657423f16af10864e7a9cf4d44416d4743c3ee513a39f548c85de"
+        },
+        {
+          "instance_id": "sympy__sympy-19254",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-19254.json",
+          "file": "sympy__sympy-19254.json",
+          "bytes": 81103,
+          "sha256": "3290db1f5d178e43babb53af59143d57ed97ef2bb9ba7fe05724a01370097041"
+        },
+        {
+          "instance_id": "sympy__sympy-20639",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-20639.json",
+          "file": "sympy__sympy-20639.json",
+          "bytes": 52649,
+          "sha256": "42b193f23d050050e801c4ea8124e1b76cda6444b3ea71d8e3062455f56c9567"
+        },
+        {
+          "instance_id": "sympy__sympy-21612",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-21612.json",
+          "file": "sympy__sympy-21612.json",
+          "bytes": 108967,
+          "sha256": "da0ab156635658a64d42c09cbe7a59b9821d74f053c13cb6a3ed54113a28df9f"
+        },
+        {
+          "instance_id": "sympy__sympy-21847",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-21847.json",
+          "file": "sympy__sympy-21847.json",
+          "bytes": 84705,
+          "sha256": "0f958f4423007663fc7a15a7b4fe9414c93707f2ddf92a8c1945d82b487ddf35"
+        },
+        {
+          "instance_id": "sympy__sympy-22840",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-22840.json",
+          "file": "sympy__sympy-22840.json",
+          "bytes": 80476,
+          "sha256": "42d6d52fcb8082edf631cc158d49417f027ec0d6532252fa1e01f5c2faa4baf0"
+        },
+        {
+          "instance_id": "sympy__sympy-23117",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-23117.json",
+          "file": "sympy__sympy-23117.json",
+          "bytes": 66682,
+          "sha256": "4bdfdb49735dee4568d4e9182cf194df6cda37560bd16a77763bca122fc71ff9"
+        },
+        {
+          "instance_id": "sympy__sympy-24152",
+          "key": "lite/20241025_OpenHands-CodeAct-2.1-sonnet-20241022/trajs/sympy__sympy-24152.json",
+          "file": "sympy__sympy-24152.json",
+          "bytes": 37426,
+          "sha256": "17ebdc02ffd93b3e60a1ab61ce9231baa3fa3ff219d19111ce7e9aaa066a4a1c"
+        }
+      ],
+      "failed": []
+    }
+  }
+}

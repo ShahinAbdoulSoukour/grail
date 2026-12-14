@@ -1,0 +1,38 @@
+{
+  "runs": [
+    {
+      "started_at": "2026-12-09T12:13:10+00:00",
+      "split": "test",
+      "trajectories": 219,
+      "configs": [
+        "keyword_gm",
+        "embedding_gm",
+        "llm_gm",
+        "keyword_nogm",
+        "embedding_nogm",
+        "llm_nogm"
+      ],
+      "grail_ext": "rq4-ext-1.0",
+      "adapters": "extended",
+      "top_k_goals": 5,
+      "operation_limit": 10,
+      "operation_score_threshold": 0.45,
+      "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+      "skipped": {
+        "llm_nogm": "ollama not reachable"
+      },
+      "seconds": {
+        "keyword_gm": 472.0,
+        "embedding_gm": 108.6,
+        "llm_gm": 109.5,
+        "keyword_nogm": 120.2,
+        "embedding_nogm": 72.5
+      },
+      "pymodelchecking_crosscheck": {
+        "verdicts_checked": 915,
+        "mismatches": 204
+      },
+      "finished_at": "2026-12-09T12:27:55+00:00"
+    }
+  ]
+}
